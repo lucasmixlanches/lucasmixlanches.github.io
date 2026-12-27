@@ -33,10 +33,10 @@ m.addEventListener?.('change',p);p()}
 /* Uma família só (Red Hat), superfícies neutras quentes e o amarelo da logo reservado para as ações */
 @font-face{font-family:"RH Display";src:url(fonts/rh-display.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"RH Text";src:url(fonts/rh-text.woff2) format("woff2");font-weight:300 700;font-display:swap}
-:root{color-scheme:dark;--bg:oklch(.165 .005 60);--up:oklch(.238 .007 60);--up2:oklch(.295 .009 60);--ink:oklch(.955 .006 80);--mut:oklch(.735 .012 75);--on:var(--dark);--ac:var(--yel);--t1:var(--yel);--t2:oklch(.74 .13 34);--ok:oklch(.76 .16 148);--hs:0;--s1:.33 .062;--s2:.235 .022;--so:.5;--line:color-mix(in oklch,var(--ink) 9%,transparent);
+:root{color-scheme:dark;--bg:oklch(.165 .005 60);--up:oklch(.238 .007 60);--up2:oklch(.295 .009 60);--ink:oklch(.955 .006 80);--mut:oklch(.735 .012 75);--on:var(--dark);--ac:var(--yel);--t1:var(--yel);--t2:oklch(.74 .13 34);--ok:oklch(.76 .16 148);--line:color-mix(in oklch,var(--ink) 9%,transparent);
 --yel:oklch(.85 .155 86);--dark:oklch(.2 .02 60);--red:oklch(.4 .135 24);--p:18px;--dsp:"RH Display","Avenir Next",system-ui,sans-serif}
 /* tema claro: página cinza bem leve, cartões brancos, vinho no lugar do amarelo nos textos */
-:root[data-t=l]{color-scheme:light;--bg:oklch(.962 .002 40);--up:oklch(1 0 0);--up2:oklch(.936 .004 40);--ink:oklch(.225 .012 40);--mut:oklch(.485 .012 45);--on:oklch(.985 .002 60);--ac:oklch(.43 .15 24);--t1:oklch(.51 .105 72);--t2:oklch(.51 .17 32);--ok:oklch(.6 .15 148);--hs:26;--s1:.915 .046;--s2:.965 .014;--so:.22;--line:color-mix(in oklch,var(--ink) 13%,transparent)}
+:root[data-t=l]{color-scheme:light;--bg:oklch(.962 .002 40);--up:oklch(1 0 0);--up2:oklch(.936 .004 40);--ink:oklch(.225 .012 40);--mut:oklch(.485 .012 45);--on:oklch(.985 .002 60);--ac:oklch(.43 .15 24);--t1:oklch(.51 .105 72);--t2:oklch(.51 .17 32);--ok:oklch(.6 .15 148);--line:color-mix(in oklch,var(--ink) 13%,transparent)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{scroll-padding-top:74px;scroll-behavior:smooth;scrollbar-gutter:stable}html:has(dialog[open]){overflow:hidden}.bd{overscroll-behavior:contain}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 "RH Text","Avenir Next",system-ui,sans-serif;overflow-x:clip;padding-bottom:170px}
@@ -86,10 +86,12 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .cats svg,.cats img{color:var(--mut);width:23px;height:23px;object-fit:contain}.cats a[aria-current]{background:var(--ink);color:var(--on)}.cats a[aria-current] svg{color:var(--on)}
 main section{padding-top:16px}main section:first-child{padding-top:8px}
 .sh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:10px}.sh.pz img{width:88px;height:62px;object-fit:contain;flex:none}.sh h2{font-size:clamp(23px,3vw,29px)}.sh p{color:var(--mut);margin-top:4px;max-width:52ch}
-.sh.as{position:relative;margin:20px 0 10px;min-height:116px;padding:16px 46% 16px var(--p);border-radius:22px;background:linear-gradient(100deg in oklch,oklch(var(--s1) min(var(--h) + var(--hs),80)),oklch(var(--s2) min(var(--h) + var(--hs),80)));box-shadow:inset 0 0 0 1px color-mix(in oklch,var(--ink) 7%,transparent)}
-.sh.as h2{font-size:clamp(20.5px,6.4vw,25px);line-height:1.08}.sh.as p{margin-top:7px;font-size:14.5px;line-height:1.35;color:color-mix(in oklch,var(--ink) 76%,transparent)}.sh.as p b{font:600 15px var(--dsp);color:var(--ink);white-space:nowrap}
-.sh.as img{position:absolute;right:10px;bottom:9px;width:47%;max-width:205px;height:128px;object-fit:contain;object-position:right bottom;filter:drop-shadow(0 9px 9px oklch(.1 .01 50/var(--so)))}
-@media(min-width:800px){.sh.as{min-height:138px;margin-top:34px}.sh.as h2{font-size:32px}.sh.as p{font-size:16px}.sh.as p b{font-size:17px}.sh.as img{right:30px;bottom:12px;height:164px;max-width:270px}}
+.sh.as{position:relative;margin:20px 0 10px;min-height:116px;padding:16px 46% 16px var(--p);border-radius:22px;background:var(--red);--ink:oklch(.955 .006 80);color:var(--ink);isolation:isolate}
+.sh.as::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:url(img/pattern-d.svg) right center;opacity:.1;-webkit-mask-image:linear-gradient(90deg,transparent 34%,#000 62%);mask-image:linear-gradient(90deg,transparent 34%,#000 62%)}
+.sh.as.y{--ink:oklch(.22 .03 50);background:var(--yel)}.sh.as.y::before{filter:brightness(0);opacity:.09}.sh.as.l{background:oklch(.52 .165 35)}
+.sh.as h2{font-size:clamp(20.5px,6.4vw,25px);line-height:1.08}.sh.as p{margin-top:7px;font-size:14.5px;line-height:1.35;color:color-mix(in oklch,var(--ink) 84%,transparent)}.sh.as.l p{color:color-mix(in oklch,var(--ink) 93%,transparent)}.sh.as p b{font:600 15px var(--dsp);color:var(--ink);white-space:nowrap}
+.sh.as img{position:absolute;right:8px;bottom:6px;width:50%;max-width:220px;height:142px;object-fit:contain;object-position:right bottom;filter:drop-shadow(0 9px 9px oklch(.1 .01 50/.32))}
+@media(min-width:800px){.sh.as{min-height:138px;margin-top:34px}.sh.as h2{font-size:32px}.sh.as p{font-size:16px}.sh.as p b{font-size:17px}.sh.as img{right:28px;bottom:10px;height:174px;max-width:290px}}
 main h3{font-size:17px;color:var(--mut);font-weight:500;letter-spacing:0;margin:16px 0 8px}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:7px}
 summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:0 var(--p);margin:12px 0 8px;border-radius:16px;background:var(--up);cursor:pointer;list-style:none;font:600 17px var(--dsp)}summary::-webkit-details-marker{display:none}summary span{font:400 15px var(--dsp);color:var(--mut);margin-left:auto}summary svg{transition:rotate .2s}details[open] summary svg{rotate:180deg}
@@ -311,7 +313,7 @@ const SEC=[
 ];
 const ZONAS=[['Cajazeira',8],['Cajueiro',1],['Cajueiro (próximo)',2],['Canabrava',8],['Carnaíba',8],['Coité',7],['Curva do S',3],['Guanabara',8],['Lagoa do Canto',3],['Mangueira',3],['Mangueira (Lagadiço)',4],['Novo Horizonte',2],['Panzu',8],['Pé de Serra',10],['Pé de Serra (proximidades)',12],['Riacho Clarice',10],['Serrota',8],['Tanque do Rumo',10],['Uriz',7],['Uriz (fazenda)',12]];
 // Imagens das seções: para trocar, substitua o arquivo de mesmo nome em img/sec/.
-const CAPA=Object.fromEntries(['pizzas','artesanais','hamburgueres','pasteis','salgados','porcoes','tapiocas','sobremesas','bebidas'].map(s=>[s,`img/sec/${s}.webp`]));
+const CAPA=Object.fromEntries(['pizzas','artesanais','hamburgueres','pasteis','salgados','porcoes','tapiocas','sobremesas','bebidas'].map(s=>[s,`img/sec/${s}.webp`]));CAPA.bebidas='img/sec/bebidas-2.webp';
 /* ===== FIM DOS DADOS ===== */
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -343,8 +345,8 @@ let S=db.get('tam','g');if(ti(S)<0)S='g';
 const rep=i=>{const t=norm(i[1]);return!i[2]||norm(i[2]).split(/, | e /).every(w=>t.includes(w))}; // descrição que só repete o nome não aparece
 const pr=p=>`<li class="it" data-q="${esc(norm('pizza '+p[1]+' '+p[2]))}"><button class="o" type="button" data-pz="${p[0]}"><span><b>${p[1]}</b><small>${p[2]}</small></span><span class="tag" data-pp="${p[0]}"></span></button><button class="add" type="button" data-pz="${p[0]}" aria-label="Montar pizza de ${p[1]}">${PLUS}</button></li>`;
 const row=(i,s)=>`<li class="it" data-q="${esc(norm(s+' '+i[1]+' '+i[2]))}"><button class="o" type="button" data-it="${i[0]}"><span><b>${i[1]}</b>${rep(i)?'':`<small>${i[2]}</small>`}</span><span class="tag">${brl(c(i[3]))}</span></button><button class="add" type="button" data-add="${i[0]}" aria-label="Adicionar ${i[1]}, ${brl(c(i[3]))}">${PLUS}</button></li>`;
-const TOM={artesanais:24,hamburgueres:42,pasteis:68,salgados:58,porcoes:66,tapiocas:36,sobremesas:30,bebidas:62}; // tom de cada seção, sempre entre vinho e mostarda
-const cab=(id,t,g)=>{const v=g.flatMap(x=>x[1]).map(x=>c(x[3]));return`<div class="sh as" style="--h:${TOM[id]}"><div><h2>${t}</h2><p>${v.length} opções<br>a partir de <b>${brl(Math.min(...v))}</b></p></div><img src="${CAPA[id]}" alt="" loading="lazy"></div>`};
+const COR={artesanais:'y',hamburgueres:'v',pasteis:'l',salgados:'y',porcoes:'v',tapiocas:'l',sobremesas:'y',bebidas:'v'}; // cor de cada seção: v vinho, y amarelo, l laranja queimado
+const cab=(id,t,g)=>{const v=g.flatMap(x=>x[1]).map(x=>c(x[3]));return`<div class="sh as ${COR[id]}"><div><h2>${t}</h2><p>${v.length} opções<br>a partir de <b>${brl(Math.min(...v))}</b></p></div><img src="${CAPA[id]}" alt="" loading="lazy"></div>`};
 $('#menu').innerHTML=`<section id="pizzas"><div class="w"><div class="sh pz"><div><h2>Pizzas</h2><p>Mais de um sabor: vale o preço do mais caro.</p></div><img src="${CAPA.pizzas}" alt="" width="88" height="62"></div><div class="seg" id="tam" role="group" aria-label="Tamanho da pizza">${TAM.map(t=>`<button type="button" data-t="${t[0]}">${t[1]}<span>${t[2]} pedaços</span></button>`).join('')}</div><button class="cta mp1" type="button" data-pz="" id="mp">Monte sua pizza</button>
 <div class="gr"><h3>Tradicionais</h3><ul class="list">${PZ.map(pr).join('')}</ul></div><details class="gr" id="esp"><summary>Sabores especiais<span id="espP"></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><ul class="list">${PE.map(pr).join('')}</ul></details></div></section>`+
 SEC.map(s=>`<section id="${s[0]}"><div class="w">${cab(s[0],s[1],s[4])}${s[4].map(g=>`<div class="gr">${g[0]?`<h3>${g[0]}</h3>`:''}<ul class="list">${g[1].map(i=>row(i,s[1]+' '+g[0])).join('')}</ul></div>`).join('')}</div></section>`).join('');
