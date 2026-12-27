@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Lucas Mix | Cardápio e pedidos</title>
+<meta name="claude:search" content="Cardápio digital da Lucas Mix com pedido pelo WhatsApp. A pessoa monta a pizza por tamanho e sabores, escolhe lanches, salgados, pastéis, tapiocas, bebidas e sobremesas, vê a taxa de entrega da localidade e envia o pedido pronto. Visual escuro e suave de aplicativo, com o pedido ao lado no computador, com cartões arredondados e botões amarelos. Parecido com aplicativos de delivery.">
+<meta name="description" content="Peça na Lucas Mix pelo WhatsApp: pizzas a partir de R$ 40,00, hambúrgueres, pastéis, salgados, tapiocas, porções, bebidas e sobremesas. Entrega em 20 localidades.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#161311">
+<meta property="og:title" content="Lucas Mix | Cardápio e pedidos">
+<meta property="og:description" content="Monte sua pizza, escolha seu lanche e envie o pedido pelo WhatsApp.">
+<meta property="og:type" content="restaurant.menu">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="preload" href="fonts/rh-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+/* Uma família só (Red Hat), superfícies neutras quentes e o amarelo da logo reservado para as ações */
+@font-face{font-family:"RH Display";src:url(fonts/rh-display.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"RH Text";src:url(fonts/rh-text.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{color-scheme:dark;--bg:oklch(.165 .005 60);--up:oklch(.238 .007 60);--up2:oklch(.295 .009 60);--ink:oklch(.955 .006 80);--mut:oklch(.735 .012 75);--yel:oklch(.85 .155 86);--dark:oklch(.2 .02 60);--red:oklch(.4 .135 24);--line:color-mix(in oklch,var(--ink) 9%,transparent);--dsp:"RH Display","Avenir Next",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:74px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 "RH Text","Avenir Next",system-ui,sans-serif;overflow-x:clip;padding-bottom:170px}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}h1,h2,h3{font-family:var(--dsp);font-weight:600;line-height:1.15;letter-spacing:-.012em;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
+a{color:inherit}.w{width:min(1120px,100% - 32px);margin-inline:auto}[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--yel);outline-offset:3px}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tag{font-family:var(--dsp);font-weight:600;white-space:nowrap;flex:none}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border-radius:16px;background:var(--yel);color:var(--dark);font-family:var(--dsp);font-weight:650;font-size:16px;text-decoration:none;text-align:center}
+.cta.b{background:var(--up2);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Lucas Mix","sameAs":["https://www.instagram.com/lucasmixlanches_11/"],"telephone":"+5575991983994","servesCuisine":["Pizza","Lanches","Salgados"],"priceRange":"R$ 3 a R$ 65","areaServed":["Cajazeira","Cajueiro","Cajueiro (próximo)","Canabrava","Carnaíba","Coité","Curva do S","Guanabara","Lagoa do Canto","Mangueira","Mangueira (Lagadiço)","Novo Horizonte","Panzu","Pé de Serra","Pé de Serra (proximidades)","Riacho Clarice","Serrota","Tanque do Rumo","Uriz","Uriz (fazenda)"],"hasMenu":{"@type":"Menu","inLanguage":"pt-BR","hasMenuSection":[{"@type":"MenuSection","name":"Pizzas","hasMenuItem":[{"@type":"MenuItem","name":"Pizza Calabresa","description":"Mussarela, calabresa, orégano, azeitona e cebola","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Portuguesa","description":"Mussarela, presunto, ovos, cebola, tomate, pimentão, milho, ervilha, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Mussarela","description":"Mussarela, tomate, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Baiana","description":"Mussarela, calabresa ralada, pimenta, azeitona e orégano","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Frango com Catupiry","description":"Mussarela, frango, catupiry, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Carne Seca","description":"Mussarela, carne seca, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Milho Verde","description":"Mussarela, milho, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Frango com Cheddar","description":"Mussarela, frango, cheddar, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Marguerita","description":"Mussarela, tomate, manjericão, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Caipira","description":"Mussarela, frango, milho verde, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Calamusa","description":"Mussarela, calabresa, tomate, orégano e azeitona","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Romeu e Julieta","description":"Queijo e goiabada","offers":[{"@type":"Offer","price":"40.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"50.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"60.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Moda da Casa","description":"Mussarela, presunto, calabresa, bacon, cebola, milho verde, ervilha, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Calabacon","description":"Mussarela, calabresa, bacon, cebola, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Lombo Canadense","description":"Mussarela, lombo, cebola, tomate, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Atum","description":"Mussarela, atum, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Quatro Queijos","description":"Mussarela, provolone, catupiry, gorgonzola, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Nordestina","description":"Mussarela, carne seca, cebola, ovos, tomate, orégano, azeitona e pimentão","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Sertaneja","description":"Mussarela, carne seca, banana-da-terra, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Frangonoff","description":"Mussarela, frango, catupiry, batata palha, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Bacon com Cheddar","description":"Mussarela, bacon, cheddar, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Bacon","description":"Mussarela, bacon, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Calafrango","description":"Mussarela, calabresa ralada, frango, orégano e azeitona","offers":[{"@type":"Offer","price":"42.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"52.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"62.00","priceCurrency":"BRL","name":"Família"}]},{"@type":"MenuItem","name":"Pizza Camarão","description":"Mussarela, camarão, orégano e azeitona","offers":[{"@type":"Offer","price":"45.00","priceCurrency":"BRL","name":"Média"},{"@type":"Offer","price":"55.00","priceCurrency":"BRL","name":"Grande"},{"@type":"Offer","price":"65.00","priceCurrency":"BRL","name":"Família"}]}]},{"@type":"MenuSection","name":"Artesanais","hasMenuItem":[{"@type":"MenuItem","name":"Clássico","description":"Pão brioche, burger 120 g, cheddar, alface, tomate e maionese especial","offers":{"@type":"Offer","price":"22.90","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Bacon Burger","description":"Pão brioche, burger 120 g, cheddar, bacon crocante e maionese especial","offers":{"@type":"Offer","price":"27.90","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Duplo Cheddar","description":"Pão brioche, 2 burgers 120 g, cheddar duplo e molho especial","offers":{"@type":"Offer","price":"32.90","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"BBQ Burger","description":"Pão brioche, burger 120 g, cheddar, bacon, cebola e molho especial","offers":{"@type":"Offer","price":"29.90","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Combo Clássico","description":"Burger, batata individual e refrigerante lata","offers":{"@type":"Offer","price":"36.90","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Combo Bacon","description":"Burger, batata individual e refrigerante lata","offers":{"@type":"Offer","price":"41.90","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Combo Duplo","description":"Burger, batata individual e refrigerante lata","offers":{"@type":"Offer","price":"46.90","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Combo BBQ","description":"Burger, batata individual e refrigerante lata","offers":{"@type":"Offer","price":"43.90","priceCurrency":"BRL"}}]},{"@type":"MenuSection","name":"Hambúrgueres","hasMenuItem":[{"@type":"MenuItem","name":"Hambúrguer","description":"Carne, alface, tomate e catupiry","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"X-Salada","description":"Carne, queijo, presunto, alface, tomate e catupiry","offers":{"@type":"Offer","price":"15.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"X-Bacon","description":"Carne, bacon, queijo, presunto, alface, tomate e catupiry","offers":{"@type":"Offer","price":"17.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"X-Calabresa","description":"Carne, calabresa, queijo, presunto, alface, tomate e catupiry","offers":{"@type":"Offer","price":"17.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"X-Egg","description":"Carne, ovos, queijo, presunto, alface, tomate e catupiry","offers":{"@type":"Offer","price":"17.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Big Burguer","description":"2 carnes, alface, tomate, catupiry, queijo e presunto","offers":{"@type":"Offer","price":"20.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"X-Tudo","description":"2 carnes, bacon, calabresa, ovos, queijo, presunto, alface, tomate, catupiry e cheddar","offers":{"@type":"Offer","price":"24.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"X-Frango","description":"Pão, frango desfiado, queijo, presunto e salada","offers":{"@type":"Offer","price":"15.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Americano","description":"Ovos, mussarela, presunto, salada e catupiry","offers":{"@type":"Offer","price":"15.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Misto","description":"Queijo e presunto","offers":{"@type":"Offer","price":"6.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Cachorro-quente","offers":{"@type":"Offer","price":"6.00","priceCurrency":"BRL"}}]},{"@type":"MenuSection","name":"Pastéis","hasMenuItem":[{"@type":"MenuItem","name":"Pastel Tradicional de Frango","description":"Frango","offers":{"@type":"Offer","price":"5.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel Tradicional de Carne Seca","description":"Carne seca","offers":{"@type":"Offer","price":"6.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel de Frango com Queijo","description":"Frango e queijo","offers":{"@type":"Offer","price":"7.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel de Carne Seca com Queijo","description":"Carne seca e queijo","offers":{"@type":"Offer","price":"7.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel de Calabresa com Queijo","description":"Calabresa e queijo","offers":{"@type":"Offer","price":"7.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel de Presunto e Queijo","description":"Presunto e queijo","offers":{"@type":"Offer","price":"7.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel Sertanejo","description":"Carne seca, banana e queijo","offers":{"@type":"Offer","price":"10.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel Charque Premium","description":"Charque e cream cheese","offers":{"@type":"Offer","price":"10.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel Especial Mix","description":"Carne seca, frango, calabresa, presunto, bacon, queijo e milho","offers":{"@type":"Offer","price":"28.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pastel com Borda de Chocolate","description":"Frango, queijo, calabresa e borda de chocolate","offers":{"@type":"Offer","price":"28.00","priceCurrency":"BRL"}}]},{"@type":"MenuSection","name":"Salgados","hasMenuItem":[{"@type":"MenuItem","name":"Enroladinho de Salsicha","offers":{"@type":"Offer","price":"5.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Bauru","description":"Queijo e presunto","offers":{"@type":"Offer","price":"5.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Esfirra","description":"Carne seca com catupiry ou frango com catupiry","offers":{"@type":"Offer","price":"5.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Risole de Queijo e Presunto","description":"Queijo e presunto","offers":{"@type":"Offer","price":"5.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Risole de Frango","offers":{"@type":"Offer","price":"5.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Coxinha de Frango com Catupiry","description":"Frango e catupiry","offers":{"@type":"Offer","price":"5.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Coxinha de Carne Seca com Catupiry","description":"Carne seca e catupiry","offers":{"@type":"Offer","price":"7.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Coxinha Mista","description":"Frango, calabresa e queijo","offers":{"@type":"Offer","price":"8.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Coxinha Charque Premium","description":"Charque e cream cheese","offers":{"@type":"Offer","price":"8.00","priceCurrency":"BRL"}}]},{"@type":"MenuSection","name":"Batatas e porções","hasMenuItem":[{"@type":"MenuItem","name":"Batata Frita","description":"Tradicional","offers":{"@type":"Offer","price":"22.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Batata Frita, meia porção","description":"Meia porção","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Batata com Bacon","description":"Batata e bacon","offers":{"@type":"Offer","price":"35.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Batata com Calabresa","description":"Batata e calabresa","offers":{"@type":"Offer","price":"35.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Batata Maluca","description":"Batata, bacon, calabresa, cheddar e catupiry","offers":{"@type":"Offer","price":"40.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Batata com Carne Seca","description":"Batata e carne seca","offers":{"@type":"Offer","price":"50.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Camarão Alho e Óleo","offers":{"@type":"Offer","price":"50.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Mini Pastéis","description":"10 unidades: calabresa com queijo ou carne com queijo","offers":{"@type":"Offer","price":"25.00","priceCurrency":"BRL"}}]},{"@type":"MenuSection","name":"Tapiocas, panquecas e caldos","hasMenuItem":[{"@type":"MenuItem","name":"Tapioca de Carne com Queijo","description":"Carne seca e queijo","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Tapioca de Frango com Queijo","description":"Frango e queijo","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Tapioca de Calabresa com Queijo","description":"Calabresa e queijo","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Tapioca de Presunto com Queijo","description":"Presunto e queijo","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Panqueca de Carne Seca","description":"Carne seca","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Panqueca de Frango","description":"Frango","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Caldo de Aipim","offers":{"@type":"Offer","price":"6.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Caldo de Mocotó","offers":{"@type":"Offer","price":"6.00","priceCurrency":"BRL"}}]},{"@type":"MenuSection","name":"Sobremesas","hasMenuItem":[{"@type":"MenuItem","name":"Pudim","offers":{"@type":"Offer","price":"7.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Pavê","offers":{"@type":"Offer","price":"10.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Trufa","offers":{"@type":"Offer","price":"4.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Cone Trufado","offers":{"@type":"Offer","price":"10.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Bolo, fatia","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Mini Vulcão de Cenoura","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}}]},{"@type":"MenuSection","name":"Bebidas","hasMenuItem":[{"@type":"MenuItem","name":"Água Mineral","description":"500 ml","offers":{"@type":"Offer","price":"3.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Água com Gás","description":"500 ml","offers":{"@type":"Offer","price":"4.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"H2O","offers":{"@type":"Offer","price":"8.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Del Valle","description":"450 ml","offers":{"@type":"Offer","price":"6.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Refrigerante Lata","offers":{"@type":"Offer","price":"6.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Refrigerante 1 Litro","offers":{"@type":"Offer","price":"12.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Refrigerante 2 Litros","offers":{"@type":"Offer","price":"16.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Vinho, taça","description":"Somente para maiores de 18 anos","offers":{"@type":"Offer","price":"8.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Suco, copo","description":"Maracujá, goiaba ou abacaxi","offers":{"@type":"Offer","price":"4.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Suco 500 ml","description":"Maracujá, goiaba ou abacaxi","offers":{"@type":"Offer","price":"8.00","priceCurrency":"BRL"}},{"@type":"MenuItem","name":"Suco 1 Litro","description":"Maracujá, goiaba ou abacaxi","offers":{"@type":"Offer","price":"16.00","priceCurrency":"BRL"}}]}]}}</script>
+</head>
+<body>
+<style>
+.top{padding-top:12px}.top .r{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.top .r img{width:64px;height:auto;display:block}
+.loc{display:flex;align-items:center;gap:9px;min-height:46px;padding:6px 15px 6px 12px;border-radius:15px;background:var(--up);max-width:230px}
+.loc svg{color:var(--yel)}.loc small{display:block;color:var(--mut);font-size:13px;line-height:1.2}.loc b{display:block;font-weight:600;font-size:15px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top h1{font-size:clamp(23px,3.6vw,34px);margin:10px 0 10px}
+.se{position:relative;display:block;margin:0}.se svg{position:absolute;left:16px;top:12px;color:var(--mut)}
+.se input{width:100%;height:48px;border:1px solid var(--line);border-radius:16px;background:var(--up);padding:0 16px 0 50px;font-size:16px}.se input::placeholder{color:var(--mut);opacity:1}
+.hr{display:flex;align-items:center;gap:8px;margin-top:8px;color:var(--mut);font-size:15px}.hr::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mut)}.hr.on::before{background:oklch(.76 .16 148)}
+.ban{display:grid;grid-template-columns:minmax(0,1fr) 40%;align-items:center;width:100%;margin-top:10px;border-radius:22px;background:var(--red);overflow:hidden;position:relative;min-height:122px}
+.ban>span{padding:14px 0 14px 20px;display:block}.ban b{display:block;font:600 clamp(20px,3.2vw,32px)/1.12 var(--dsp);letter-spacing:-.012em}.ban em{display:block;font-style:normal;margin:3px 0 10px;font-size:15px;color:color-mix(in oklch,var(--ink) 84%,var(--red))}
+.ban .cta{min-height:38px;padding:5px 16px;border-radius:13px;font-size:15px}
+.ban img{position:absolute;width:min(330px,50%);height:auto;right:-12%;top:50%;translate:0 -50%}
+@media(min-width:800px){.top .r img{width:104px}.ban{min-height:200px}.ban>span{padding-left:38px}.ban img{right:3%;width:400px}}
+</style>
+<header class="top"><div class="w">
+  <div class="r"><img src="img/logo.webp" width="124" height="128" alt="Lucas Mix: pizza, lanches, salgados, açaí e bebidas">
+  <button class="loc" type="button" data-zona><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span><small id="locS">Entregar em</small><b id="locT">Escolher local</b></span></button></div>
+  <p class="hr" id="hr" hidden></p>
+  <h1>O que vai ser hoje?</h1>
+  <label class="se" for="busca"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><input id="busca" type="search" placeholder="Buscar sabor ou ingrediente" aria-label="Buscar no cardápio" autocomplete="off"></label>
+  <button class="ban" type="button" data-pz="" id="ban"><span><b>Monte sua pizza</b><em>Até 3 sabores na família</em><span class="cta">Escolher sabores</span></span><img src="img/sec/banner.webp" width="820" height="681" alt="" fetchpriority="high"></button>
+</div></header>
+
+<style>
+.cats{position:sticky;top:0;z-index:5;background:color-mix(in oklch,var(--bg) 94%,transparent);backdrop-filter:blur(14px);margin-top:6px}
+.cats nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:10px;padding-inline:max(16px,(100vw - 1120px)/2)}
+.cats a{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 13px 0 10px;border-radius:14px;background:var(--up);text-decoration:none;font-weight:500;font-size:15px}
+.cats svg,.cats img{color:var(--mut);width:23px;height:23px;object-fit:contain}.cats a[aria-current]{background:var(--ink);color:var(--dark)}.cats a[aria-current] svg{color:var(--dark)}
+main section{padding-top:22px}main section:first-child{padding-top:8px}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:10px}.sh.pz img{width:88px;height:62px;object-fit:contain;flex:none}.sh h2{font-size:clamp(23px,3vw,29px)}.sh p{color:var(--mut);margin-top:4px;max-width:52ch}
+.sh.as{background:var(--up);border-radius:22px;padding:9px 12px 9px 20px;min-height:118px}.sh.as img{width:min(40%,190px);height:100px;object-fit:contain;flex:none}@media(min-width:800px){.sh.as{padding:12px 34px 12px 30px}.sh.as img{height:138px;width:220px}}
+main h3{font-size:17px;color:var(--mut);font-weight:500;letter-spacing:0;margin:16px 0 8px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:7px}
+summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:0 16px;margin:12px 0 8px;border-radius:16px;background:var(--up);cursor:pointer;list-style:none;font:600 17px var(--dsp)}summary::-webkit-details-marker{display:none}summary span{font:400 15px var(--dsp);color:var(--mut);margin-left:auto}summary svg{transition:rotate .2s}details[open] summary svg{rotate:180deg}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--up);border-radius:16px;padding:8px 8px 8px 16px}
+.it .o{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:center;min-height:44px}
+.it b{display:block;font:600 16.5px/1.25 var(--dsp)}.it small{display:block;font-size:14px;color:var(--mut);line-height:1.35;margin-top:2px}.it .tag{font-size:15.5px}
+.it .add{width:44px;height:44px;border-radius:14px;background:var(--up2);color:var(--yel);display:grid;place-items:center;transition:background .15s}.it .add:hover{background:var(--yel);color:var(--dark)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:var(--up);border-radius:18px;padding:4px}
+.seg button{min-height:50px;border-radius:14px;text-align:center;font-weight:600;padding:7px 4px;line-height:1.25;color:var(--mut)}.seg button span{display:block;font-weight:400;font-size:13.5px}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--dark)}
+#nada{padding-block:60px;text-align:center;color:var(--mut)}
+footer{margin-top:44px;padding-block:28px 24px;border-top:1px solid var(--line);color:var(--mut);font-size:14.5px}
+footer .w{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 18px;align-items:center}footer .lg{width:84px;height:auto;display:block}
+footer .so{display:grid;gap:8px}footer .so a{display:flex;align-items:center;gap:13px;min-height:54px;padding:7px 16px 7px 8px;border-radius:16px;background:var(--up);color:var(--ink);text-decoration:none;transition:background .15s}footer .so a:hover{background:var(--up2)}
+footer .so i{width:40px;height:40px;border-radius:11px;background:var(--up2);color:var(--yel);display:grid;place-items:center;flex:none}footer .so svg{width:21px;height:21px}footer .so b{display:block;font:600 15.5px/1.25 var(--dsp)}footer .so small{display:block;font-size:14px;line-height:1.3;color:var(--mut)}
+footer .le{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;border-top:1px solid var(--line);padding-top:12px}footer .le>*{display:inline-flex;align-items:center;gap:7px;min-height:44px}footer .le svg{width:18px;height:18px}footer .le a{color:var(--ink);font-weight:600;letter-spacing:.02em;text-decoration:none}footer .le button:hover,footer .le a:hover{color:var(--yel)}
+@media(max-width:480px){footer .le .by{flex-basis:100%;justify-content:center}}
+@media(min-width:700px){footer .so{display:flex;justify-content:flex-end}}
+</style>
+<div class="lay"><div>
+<div class="cats"><nav aria-label="Categorias" id="nav"></nav></div>
+<main id="menu"></main>
+<p id="nada" class="w" hidden></p>
+</div><aside aria-label="Seu pedido"><h2>Seu pedido</h2><div class="sc"><div id="aL"></div><div class="up" id="aU"></div></div><div class="tt" id="aS"></div><button class="cta" type="button" id="aG">Continuar</button></aside></div>
+<footer><div class="w"><img class="lg" src="img/logo.webp" width="84" height="87" alt="Lucas Mix" loading="lazy">
+  <div class="so"><a href="https://wa.me/5575991983994" target="_blank" rel="noopener"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></i><span><b>WhatsApp</b><small>(75) 9 9198-3994</small></span></a>
+  <a href="https://www.instagram.com/lucasmixlanches_11/" target="_blank" rel="noopener"><i aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.8 7.2h.01" stroke-width="2.4"/></svg></i><span><b>Instagram</b><small>@lucasmixlanches_11</small></span></a></div>
+  <div class="le"><button type="button" id="priv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500 5 6v5.500c0 4.300 2.900 7.500 7 9 4.100-1.500 7-4.700 7-9V6z"/><path d="m9 12 2.200 2.200L15.200 10"/></svg>Privacidade e termos</button><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="14" rx="3"/><path d="m4 16.500 4.500-4.500 4 4 2.500-2.500 5 4.500"/><circle cx="15.500" cy="9.500" r="1.200"/></svg>Imagens ilustrativas</span><span class="by">Feito por <a href="https://impressou.tallisdocarmo.com.br" target="_blank" rel="noopener">IMPRESSOU</a></span></div></div></footer>
+
+<style>
+.dock{position:fixed;inset:auto 0 0;z-index:6;background:color-mix(in oklch,var(--bg) 95%,transparent);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.dock>div{display:flex;align-items:center;gap:8px;width:min(560px,100%);margin-inline:auto;padding:0 12px;min-height:64px}
+.tabs{display:flex;flex:1;justify-content:space-around}.tabs button{display:grid;justify-items:center;gap:2px;min-width:44px;min-height:44px;align-content:center;font-size:13px;color:var(--mut)}.tabs [aria-current]{color:var(--ink)}
+.has .tabs{flex:none;gap:2px}.has .tabs span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cart{flex:1}.cart button{width:100%;min-height:50px;border-radius:16px;background:var(--yel);color:var(--dark);display:flex;align-items:center;gap:8px;padding:6px 15px 6px 9px;font:650 15.5px var(--dsp);white-space:nowrap}.cart i{font-style:normal;min-width:28px;height:28px;line-height:28px;border-radius:9px;background:var(--dark);color:var(--yel);text-align:center;font-size:14px;padding-inline:5px}#cT{margin-left:auto}
+aside{display:none}
+@media(min-width:1000px){body{padding-bottom:30px}.dock{display:none}header.top .w,.lay,footer .w{width:min(1240px,100% - 48px);margin-inline:auto}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}.lay .w{width:100%}.cats nav{padding-inline:0;flex-wrap:wrap;gap:4px}.cats a{padding-inline:10px;font-size:14.5px}.cats a svg{display:none}html{scroll-padding-top:66px}}@media(min-width:1000px) and (max-width:1279px){html{scroll-padding-top:112px}}@media(min-width:1000px){
+aside{display:flex;flex-direction:column;position:sticky;top:12px;margin-top:12px;max-height:calc(100dvh - 24px);background:var(--up);border-radius:22px;padding:20px}aside h2{font-size:21px;margin-bottom:12px}aside .sc{overflow-y:auto;flex:1}aside .ln{background:none;padding-inline:0;border-radius:0;border-bottom:1px solid var(--line);margin:0}aside .cta{margin-top:16px;width:100%}aside .sc>p{color:var(--mut)}}
+.up{margin-top:14px}.up h3{margin:0 0 8px;font-size:16px;color:var(--ink)}.up .it{margin-bottom:6px}aside .up .it,dialog .up .it{background:var(--up2)}aside .up .add,dialog .up .add{background:var(--up)}
+.ed{color:var(--yel);font-size:14.5px;font-weight:500;min-height:44px;padding:0 12px;margin-block:-11px}.pe{display:flex;align-items:center;gap:4px}#c2 h3:first-of-type{margin-top:6px}
+.sel{position:sticky;top:-4px;z-index:2;background:var(--bg);padding-block:4px 8px}.sel .in{margin-top:8px;min-height:46px}.pv li button{min-height:30px;color:inherit;display:inline-flex;gap:7px;align-items:center}.pv li svg{width:14px;height:14px;opacity:.75}
+.av{background:var(--up);border-radius:14px;padding:11px 14px;margin-top:12px;font-size:15px;color:var(--ink)!important}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(580px,100%);max-width:none;max-height:92dvh;border-radius:26px;margin:auto;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+dialog::backdrop{background:oklch(.08 .004 60/.7)}dialog[open]{display:flex;flex-direction:column}
+dialog header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 14px 12px 22px}dialog header h2{font-size:21px}
+.x{width:44px;height:44px;border-radius:14px;background:var(--up);display:grid;place-items:center;flex:none}.x svg{width:14px;stroke-width:2.2}
+.bd{overflow-y:auto;padding:4px 20px 20px;flex:1}.bd>p{color:var(--mut)}dialog .ft{padding:12px 20px 18px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center}.ft .cta{flex:1}
+@media(max-width:640px){dialog{margin:auto 0 0;border-radius:26px 26px 0 0}}
+.pv{display:flex;gap:14px;align-items:center;background:var(--up);border-radius:18px;padding:9px 14px;min-height:92px}#pD{width:68px;flex:none}.pv li{font:600 16px/1.4 var(--dsp)}.pv p{color:var(--mut);font-size:15px}
+.op{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:13px;align-items:center;width:100%;min-height:54px;padding-block:11px;border-bottom:1px solid var(--line);line-height:1.35}
+.op::before{content:"";width:22px;height:22px;border-radius:7px;border:1.5px solid color-mix(in oklch,var(--mut) 70%,transparent)}.op.r::before{border-radius:50%}
+.op[aria-checked=true]::before{background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' fill='none' stroke='%23241c10' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 11.5 3.3 3.2L16 8'/%3E%3C/svg%3E") center/100%;border-color:transparent}
+.op b{font-weight:600}.op small{display:block;color:var(--mut);font-size:14px}.op[aria-disabled=true]{opacity:.45}.op .tag{font-size:15px}
+dialog h3{font-size:16px;margin:24px 0 8px}
+label{display:block;font-weight:500;font-size:15px;margin-top:14px}.in{display:block;width:100%;margin-top:6px;min-height:50px;border-radius:14px;border:1px solid color-mix(in oklch,var(--ink) 17%,transparent);background:var(--up);padding:12px 14px;font-size:16px;font-weight:400}.in::placeholder{color:var(--mut);opacity:1}
+.in[aria-invalid=true]{border-color:var(--yel)}.er{color:var(--yel);font-size:14px;font-weight:500;display:block;margin-top:4px}.er:empty{display:none}
+.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+.qt{display:flex;align-items:center;background:var(--up2);border-radius:14px;flex:none}.qt button{width:42px;height:44px;text-align:center;font-size:20px}.qt output{min-width:20px;text-align:center;font-weight:600}
+.ln{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 14px;padding:13px 14px;background:var(--up);border-radius:18px;margin-bottom:8px;align-items:center}.ln small{display:block;color:var(--mut);font-size:14.5px}.ln .qt{grid-column:2;grid-row:1/3}.ln b{font:600 16px/1.3 var(--dsp)}.ln .tag{font-size:15px}
+.tt{display:grid;gap:7px;margin-top:20px;color:var(--mut)}.tt div{display:flex;justify-content:space-between;gap:12px}.tt .T{font:650 20px var(--dsp);color:var(--ink);margin-top:5px}
+.zs button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;border-bottom:1px solid var(--line)}.zs button[aria-pressed=true]{color:var(--yel);font-weight:600}
+#toast{position:fixed;inset:auto 0 92px;margin:auto;width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--dark);font-weight:500;font-size:15px;padding:10px 18px;border-radius:14px;z-index:7;opacity:0;visibility:hidden;transition:opacity .2s;display:flex;align-items:center;gap:14px}#toast.on{opacity:1;visibility:visible}#toast button{font-weight:700;text-decoration:underline;min-height:32px}
+</style>
+<div class="dock"><div id="dk"><div class="tabs"><button type="button" id="tI"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2 12 4.5l8 6.7V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>Início</span></button><button type="button" id="tB"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>Buscar</span></button><button type="button" data-zona><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Entrega</span></button></div><div class="cart" id="cart" hidden><button type="button" data-ped><i id="cN"></i>Ver pedido<span id="cT"></span></button></div></div></div>
+<div id="toast" role="status"></div>
+<dialog id="dZ" aria-labelledby="zH"><header><h2 id="zH">Onde vamos entregar?</h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header><div class="bd"><p>A taxa entra no total do pedido.</p><div class="zs" id="zs"></div></div></dialog>
+<dialog id="dP" aria-labelledby="dPh"><header><h2 id="dPh">Monte sua pizza</h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header>
+  <div class="bd"><div class="seg" id="pS" role="group" aria-label="Tamanho"></div><div class="sel"><div class="pv"><svg id="pD" viewBox="-52 -52 104 104" aria-hidden="true"></svg><div><ul id="pL"></ul><p id="pH" aria-live="polite"></p></div></div><input class="in" id="pB" type="search" placeholder="Buscar sabor ou ingrediente" aria-label="Buscar sabor" autocomplete="off"></div>
+  <p id="pN" hidden>Nenhum sabor encontrado.</p><div id="pF"></div><label for="pO">Observação</label><textarea class="in" id="pO" rows="2" maxlength="140" placeholder="Ex.: sem cebola"></textarea></div>
+  <div class="ft"><button class="cta" type="button" id="pA"></button></div></dialog>
+
+<dialog id="dI" aria-labelledby="iH"><header><h2 id="iH"></h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header>
+  <div class="bd"><p id="iD"></p><div id="iO"></div><label for="iB" id="iBl">Observação</label><textarea class="in" id="iB" rows="2" maxlength="140"></textarea></div>
+  <div class="ft"><div class="qt"><button type="button" id="iM" aria-label="Diminuir">−</button><output id="iQ">1</output><button type="button" id="iP" aria-label="Aumentar">+</button></div><button class="cta" type="button" id="iA"></button></div></dialog>
+
+<dialog id="dC" aria-labelledby="cH"><header><h2 id="cH">Seu pedido</h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header>
+  <div class="bd"><div id="c1"><div id="cL"></div><div class="up" id="cU"></div></div><div id="c2" hidden><p class="av" id="avi" hidden></p>
+  <h3>Como você quer receber</h3><div class="seg" id="kM" role="group" aria-label="Entrega ou retirada"><button type="button" data-m="e">Entrega</button><button type="button" data-m="r">Retirada</button></div>
+  <label for="kNome">Seu nome</label><input class="in" id="kNome" autocomplete="name" maxlength="60"><span class="er" id="eNome"></span>
+  <div id="kE"><label for="kZona">Localidade</label><select class="in" id="kZona"></select><span class="er" id="eZona"></span>
+    <div id="kOut" hidden><label for="kLocal">Qual é a localidade?</label><input class="in" id="kLocal" maxlength="60"><span class="er" id="eLocal"></span></div>
+    <div class="two"><div><label for="kRua">Rua ou estrada</label><input class="in" id="kRua" autocomplete="address-line1" maxlength="90"><span class="er" id="eRua"></span></div><div><label for="kNum">Número</label><input class="in" id="kNum" maxlength="12" placeholder="s/n"></div></div>
+    <label for="kRef">Ponto de referência</label><input class="in" id="kRef" maxlength="120" placeholder="Ex.: casa azul depois da escola"></div>
+  <h3>Pagamento</h3><div class="seg" id="kP" role="group" aria-label="Forma de pagamento"><button type="button" data-p="Pix">Pix</button><button type="button" data-p="Cartão">Cartão</button><button type="button" data-p="Dinheiro">Dinheiro</button></div>
+  <p id="kPx"></p><div id="kD" hidden><label for="kTroco">Troco para quanto?</label><input class="in" id="kTroco" inputmode="decimal" maxlength="9" placeholder="Deixe vazio se não precisar"><span class="er" id="eTroco"></span></div>
+  </div><div class="tt" id="cS"></div></div>
+  <div class="ft"><button class="cta b" type="button" id="bk" style="flex:none" hidden>Voltar</button><button class="cta" type="button" id="nx">Continuar</button><a class="cta" hidden id="send" target="_blank" rel="noopener" href="https://wa.me/5575991983994">Enviar pelo WhatsApp</a></div></dialog>
+
+<dialog id="dF" aria-labelledby="fH"><header><h2 id="fH">Falta só enviar</h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header>
+  <div class="bd"><p>O pedido foi escrito para você no WhatsApp. Aperte enviar na conversa e espere a confirmação da Lucas Mix.</p><label for="fT">Se o WhatsApp não abriu, copie o pedido e mande para (75) 9 9198-3994</label><textarea class="in" id="fT" rows="9" readonly></textarea></div>
+  <div class="ft"><button class="cta b" type="button" id="fC">Copiar</button><button class="cta" type="button" id="fN">Já enviei, limpar</button></div></dialog>
+
+<dialog id="dV" aria-labelledby="vH"><header><h2 id="vH">Privacidade e termos</h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header>
+  <div class="bd"><h3>Seus dados</h3><p>Nome, endereço e itens ficam guardados só neste aparelho, para você não digitar de novo. Eles chegam à Lucas Mix quando você envia a mensagem no WhatsApp.</p><h3>Pedidos</h3><p>O pedido só vale depois da confirmação da loja na conversa. Disponibilidade, prazo e pagamento são combinados por lá. As imagens são ilustrativas.</p><h3>Bebida alcoólica</h3><p>Vinho é vendido somente para maiores de 18 anos.</p></div>
+  <div class="ft"><button class="cta b" type="button" id="vD">Apagar meus dados deste aparelho</button></div></dialog>
+
+<script>
+/* ===== DADOS DA LOJA: edite aqui ===== */
+const FONE='5575991983994';
+// Horário de funcionamento. Enquanto for null, a página não mostra aberto ou fechado.
+// Um item por dia, de domingo a sábado: ['18:00','23:00'] ou null quando não abre. Exemplo:
+// const HORARIO=[['18:00','23:30'],null,['18:00','23:00'],['18:00','23:00'],['18:00','23:00'],['18:00','00:30'],['18:00','00:30']];
+const HORARIO=null;
+const TAM=[['m','Média',4,2],['g','Grande',8,2],['f','Família',12,3]]; // id, nome, pedaços, máximo de sabores
+// id, nome, ingredientes, [média, grande, família]
+const N=[40,50,60],E=[42,52,62];
+const PZ=[
+['calabresa','Calabresa','Mussarela, calabresa, orégano, azeitona e cebola',N],
+['portuguesa','Portuguesa','Mussarela, presunto, ovos, cebola, tomate, pimentão, milho, ervilha, orégano e azeitona',N],
+['mussarela','Mussarela','Mussarela, tomate, orégano e azeitona',N],
+['baiana','Baiana','Mussarela, calabresa ralada, pimenta, azeitona e orégano',N],
+['frango-catupiry','Frango com Catupiry','Mussarela, frango, catupiry, orégano e azeitona',N],
+['carne-seca','Carne Seca','Mussarela, carne seca, orégano e azeitona',N],
+['milho','Milho Verde','Mussarela, milho, orégano e azeitona',N],
+['frango-cheddar','Frango com Cheddar','Mussarela, frango, cheddar, orégano e azeitona',N],
+['marguerita','Marguerita','Mussarela, tomate, manjericão, orégano e azeitona',N],
+['caipira','Caipira','Mussarela, frango, milho verde, orégano e azeitona',N],
+['calamusa','Calamusa','Mussarela, calabresa, tomate, orégano e azeitona',N],
+['romeu','Romeu e Julieta','Queijo e goiabada',N]];
+const PE=[
+['moda','Moda da Casa','Mussarela, presunto, calabresa, bacon, cebola, milho verde, ervilha, orégano e azeitona',E],
+['calabacon','Calabacon','Mussarela, calabresa, bacon, cebola, orégano e azeitona',E],
+['lombo','Lombo Canadense','Mussarela, lombo, cebola, tomate, orégano e azeitona',E],
+['atum','Atum','Mussarela, atum, orégano e azeitona',E],
+['quatro-queijos','Quatro Queijos','Mussarela, provolone, catupiry, gorgonzola, orégano e azeitona',E],
+['nordestina','Nordestina','Mussarela, carne seca, cebola, ovos, tomate, orégano, azeitona e pimentão',E],
+['sertaneja','Sertaneja','Mussarela, carne seca, banana-da-terra, orégano e azeitona',E],
+['frangonoff','Frangonoff','Mussarela, frango, catupiry, batata palha, orégano e azeitona',E],
+['bacon-cheddar','Bacon com Cheddar','Mussarela, bacon, cheddar, orégano e azeitona',E],
+['bacon','Bacon','Mussarela, bacon, orégano e azeitona',E],
+['calafrango','Calafrango','Mussarela, calabresa ralada, frango, orégano e azeitona',E],
+['camarao','Camarão','Mussarela, camarão, orégano e azeitona',[45,55,65]]];
+const SUCO=['Maracujá','Goiaba','Abacaxi'];
+// seções: id, título, texto, (não usado), [ [subtítulo, [ [id, nome, descrição, preço, opções, dica da observação] ] ] ]
+const SEC=[
+['artesanais','Artesanais','No pão brioche, com burger de 120 g.',1,[['',[
+ ['art-classico','Clássico','Pão brioche, burger 120 g, cheddar, alface, tomate e maionese especial',22.9],
+ ['art-bacon','Bacon Burger','Pão brioche, burger 120 g, cheddar, bacon crocante e maionese especial',27.9],
+ ['art-duplo','Duplo Cheddar','Pão brioche, 2 burgers 120 g, cheddar duplo e molho especial',32.9],
+ ['art-bbq','BBQ Burger','Pão brioche, burger 120 g, cheddar, bacon, cebola e molho especial',29.9]]],
+ ['Combos',[
+ ['cb-classico','Combo Clássico','Burger, batata individual e refrigerante lata',36.9,,'Qual refrigerante?'],
+ ['cb-bacon','Combo Bacon','Burger, batata individual e refrigerante lata',41.9,,'Qual refrigerante?'],
+ ['cb-duplo','Combo Duplo','Burger, batata individual e refrigerante lata',46.9,,'Qual refrigerante?'],
+ ['cb-bbq','Combo BBQ','Burger, batata individual e refrigerante lata',43.9,,'Qual refrigerante?']]]]],
+['hamburgueres','Hambúrgueres','',0,[['',[
+ ['h-simples','Hambúrguer','Carne, alface, tomate e catupiry',12],
+ ['h-salada','X-Salada','Carne, queijo, presunto, alface, tomate e catupiry',15],
+ ['h-bacon','X-Bacon','Carne, bacon, queijo, presunto, alface, tomate e catupiry',17],
+ ['h-calabresa','X-Calabresa','Carne, calabresa, queijo, presunto, alface, tomate e catupiry',17],
+ ['h-egg','X-Egg','Carne, ovos, queijo, presunto, alface, tomate e catupiry',17],
+ ['h-big','Big Burguer','2 carnes, alface, tomate, catupiry, queijo e presunto',20],
+ ['h-tudo','X-Tudo','2 carnes, bacon, calabresa, ovos, queijo, presunto, alface, tomate, catupiry e cheddar',24],
+ ['h-frango','X-Frango','Pão, frango desfiado, queijo, presunto e salada',15],
+ ['h-americano','Americano','Ovos, mussarela, presunto, salada e catupiry',15],
+ ['h-misto','Misto','Queijo e presunto',6],
+ ['h-cachorro','Cachorro-quente','',6]]]]],
+['pasteis','Pastéis','',0,[['',[
+ ['p-frango','Pastel Tradicional de Frango','Frango',5],
+ ['p-carne','Pastel Tradicional de Carne Seca','Carne seca',6],
+ ['p-frangoq','Pastel de Frango com Queijo','Frango e queijo',7],
+ ['p-carneq','Pastel de Carne Seca com Queijo','Carne seca e queijo',7],
+ ['p-calabq','Pastel de Calabresa com Queijo','Calabresa e queijo',7],
+ ['p-presq','Pastel de Presunto e Queijo','Presunto e queijo',7],
+ ['p-sertanejo','Pastel Sertanejo','Carne seca, banana e queijo',10],
+ ['p-charque','Pastel Charque Premium','Charque e cream cheese',10]]],
+ ['Pastéis especiais',[
+ ['p-mix','Pastel Especial Mix','Carne seca, frango, calabresa, presunto, bacon, queijo e milho',28],
+ ['p-choc','Pastel com Borda de Chocolate','Frango, queijo, calabresa e borda de chocolate',28]]]]],
+['salgados','Salgados','',0,[['',[
+ ['s-enrol','Enroladinho de Salsicha','',5],
+ ['s-bauru','Bauru','Queijo e presunto',5],
+ ['s-esfirra','Esfirra','Carne seca com catupiry ou frango com catupiry',5,['Carne seca com catupiry','Frango com catupiry']],
+ ['s-risole','Risole de Queijo e Presunto','Queijo e presunto',5],
+ ['s-risolef','Risole de Frango','',5]]],
+ ['Coxinhas',[
+ ['c-frango','Coxinha de Frango com Catupiry','Frango e catupiry',5],
+ ['c-carne','Coxinha de Carne Seca com Catupiry','Carne seca e catupiry',7],
+ ['c-mista','Coxinha Mista','Frango, calabresa e queijo',8],
+ ['c-charque','Coxinha Charque Premium','Charque e cream cheese',8]]]]],
+['porcoes','Batatas e porções','',1,[['',[
+ ['b-inteira','Batata Frita','Tradicional',22],
+ ['b-meia','Batata Frita, meia porção','Meia porção',12],
+ ['b-bacon','Batata com Bacon','Batata e bacon',35],
+ ['b-calab','Batata com Calabresa','Batata e calabresa',35],
+ ['b-maluca','Batata Maluca','Batata, bacon, calabresa, cheddar e catupiry',40],
+ ['b-carne','Batata com Carne Seca','Batata e carne seca',50],
+ ['po-camarao','Camarão Alho e Óleo','',50],
+ ['po-mini','Mini Pastéis','10 unidades: calabresa com queijo ou carne com queijo',25,['Calabresa com queijo','Carne com queijo']]]]]],
+['tapiocas','Tapiocas, panquecas e caldos','',0,[['Tapiocas',[
+ ['t-carne','Tapioca de Carne com Queijo','Carne seca e queijo',12],
+ ['t-frango','Tapioca de Frango com Queijo','Frango e queijo',12],
+ ['t-calab','Tapioca de Calabresa com Queijo','Calabresa e queijo',12],
+ ['t-pres','Tapioca de Presunto com Queijo','Presunto e queijo',12]]],
+ ['Panquecas',[['pq-carne','Panqueca de Carne Seca','Carne seca',12],['pq-frango','Panqueca de Frango','Frango',12]]],
+ ['Caldos',[['cl-aipim','Caldo de Aipim','',6],['cl-mocoto','Caldo de Mocotó','',6]]]]],
+['sobremesas','Sobremesas','',0,[['',[
+ ['d-pudim','Pudim','',7],['d-pave','Pavê','',10],['d-trufa','Trufa','',4],['d-cone','Cone Trufado','',10],['d-bolo','Bolo, fatia','',12],['d-vulcao','Mini Vulcão de Cenoura','',12]]]]],
+['bebidas','Bebidas','',0,[['',[
+ ['r-agua','Água Mineral','500 ml',3],['r-gas','Água com Gás','500 ml',4],['r-h2o','H2O','',8],['r-valle','Del Valle','450 ml',6,,'Qual sabor?'],
+ ['r-lata','Refrigerante Lata','',6,,'Qual refrigerante?'],['r-1l','Refrigerante 1 Litro','',12,,'Qual refrigerante?'],['r-2l','Refrigerante 2 Litros','',16,,'Qual refrigerante?'],
+ ['r-vinho','Vinho, taça','Somente para maiores de 18 anos',8]]],
+ ['Sucos naturais',[['u-copo','Suco, copo','Maracujá, goiaba ou abacaxi',4,SUCO],['u-500','Suco 500 ml','Maracujá, goiaba ou abacaxi',8,SUCO],['u-1l','Suco 1 Litro','Maracujá, goiaba ou abacaxi',16,SUCO]]]]]
+];
+const ZONAS=[['Cajazeira',8],['Cajueiro',1],['Cajueiro (próximo)',2],['Canabrava',8],['Carnaíba',8],['Coité',7],['Curva do S',3],['Guanabara',8],['Lagoa do Canto',3],['Mangueira',3],['Mangueira (Lagadiço)',4],['Novo Horizonte',2],['Panzu',8],['Pé de Serra',10],['Pé de Serra (proximidades)',12],['Riacho Clarice',10],['Serrota',8],['Tanque do Rumo',10],['Uriz',7],['Uriz (fazenda)',12]];
+// Imagens das seções: para trocar, substitua o arquivo de mesmo nome em img/sec/.
+const CAPA=Object.fromEntries(['pizzas','artesanais','hamburgueres','pasteis','salgados','porcoes','tapiocas','sobremesas','bebidas'].map(s=>[s,`img/sec/${s}.webp`]));
+/* ===== FIM DOS DADOS ===== */
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const c=v=>Math.round(v*100),brl=v=>'R$ '+(v/100).toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const db={get(k,d){try{return JSON.parse(localStorage.getItem('lm_'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('lm_'+k,JSON.stringify(v))}catch{}},del(k){try{localStorage.removeItem('lm_'+k)}catch{}}};
+const PX=[...PZ,...PE],P=Object.fromEntries(PX.map(p=>[p[0],p])),I=Object.fromEntries(SEC.flatMap(s=>s[4].flatMap(g=>g[1])).map(i=>[i[0],i]));
+const ti=s=>TAM.findIndex(t=>t[0]===s);
+
+/* cardápio */
+const IC={pizzas:'<path d="M3.5 7.2C8.8 4.6 15.2 4.6 20.5 7.2L12 21z"/><path d="M5 10c4.4-2 9.6-2 14 0"/><circle cx="10" cy="12.5" r="1"/><circle cx="13.5" cy="14.5" r="1"/>',
+artesanais:'<path d="M4 11a8 6 0 0 1 16 0zM4 14.5l2.7 1.5 2.7-1.5 2.6 1.5 2.7-1.5 2.6 1.5 2.7-1.5M4.5 18h15a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 18zM12 5V2.5"/>',
+hamburgueres:'<path d="M4 11.5a8 6.5 0 0 1 16 0zM3.5 15h17M4.5 18h15a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 18zM9 8.5h.01M13 7.5h.01"/>',
+pasteis:'<path d="M3 16.5a9 9.5 0 0 1 18 0c0 1-.8 1.5-1.8 1.5H4.8c-1 0-1.8-.5-1.8-1.5zM7 15a5.2 5 0 0 1 10 0"/>',
+salgados:'<path d="M12 3.5c.8 3.3 8 5.5 8 11.2 0 3.6-3.400 5.8-8 5.8s-8-2.2-8-5.8C4 9 11.2 6.8 12 3.5zM9 13h.01M13 11h.01M15.5 14.5h.01M11.5 16.5h.01"/>',
+porcoes:'<path d="M5.5 11h13L17 21H7zM7.5 11V5M10.5 11V3M13.5 11V4.5M16.5 11V6"/>',
+tapiocas:'<path d="M3.5 12h17a8.5 8 0 0 1-17 0zM8 20.5h8M9 8.5c-1-1.5 1-2 0-3.5M14 8.5c-1-1.5 1-2 0-3.5"/>',
+sobremesas:'<path d="M7.5 7h9l2.5 10H5zM3 20h18M6.6 10.5c1.5 2 3 2 3.6 0 .8 2 2.8 2 3.6 0 .6 2 2.1 2 3.6 0"/>',
+bebidas:'<path d="M6 8h12l-1.5 13h-9zM6.5 12.5h11M12 8l1.5-5H17"/>'};
+const PLUS='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M6 12h12"/></svg>';
+let S=db.get('tam','g');if(ti(S)<0)S='g';
+const rep=i=>{const t=norm(i[1]);return!i[2]||norm(i[2]).split(/, | e /).every(w=>t.includes(w))}; // descrição que só repete o nome não aparece
+const pr=p=>`<li class="it" data-q="${esc(norm('pizza '+p[1]+' '+p[2]))}"><button class="o" type="button" data-pz="${p[0]}"><span><b>${p[1]}</b><small>${p[2]}</small></span><span class="tag" data-pp="${p[0]}"></span></button><button class="add" type="button" data-pz="${p[0]}" aria-label="Montar pizza de ${p[1]}">${PLUS}</button></li>`;
+const row=(i,s)=>`<li class="it" data-q="${esc(norm(s+' '+i[1]+' '+i[2]))}"><button class="o" type="button" data-it="${i[0]}"><span><b>${i[1]}</b>${rep(i)?'':`<small>${i[2]}</small>`}</span><span class="tag">${brl(c(i[3]))}</span></button><button class="add" type="button" data-add="${i[0]}" aria-label="Adicionar ${i[1]}, ${brl(c(i[3]))}">${PLUS}</button></li>`;
+const cab=(id,t,d)=>`<div class="sh${CAPA[id]?' as':''}"><div><h2>${t}</h2>${d?`<p>${d}</p>`:''}</div>${CAPA[id]?`<img src="${CAPA[id]}" alt="" loading="lazy">`:''}</div>`;
+$('#menu').innerHTML=`<section id="pizzas"><div class="w"><div class="sh pz"><div><h2>Pizzas</h2><p>Mais de um sabor: vale o preço do mais caro.</p></div><img src="${CAPA.pizzas}" alt="" width="88" height="62"></div><div class="seg" id="tam" role="group" aria-label="Tamanho da pizza">${TAM.map(t=>`<button type="button" data-t="${t[0]}">${t[1]}<span>${t[2]} pedaços</span></button>`).join('')}</div>
+<div class="gr"><h3>Tradicionais</h3><ul class="list">${PZ.map(pr).join('')}</ul></div><details class="gr" id="esp"><summary>Sabores especiais<span id="espP"></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><ul class="list">${PE.map(pr).join('')}</ul></details></div></section>`+
+SEC.map(s=>`<section id="${s[0]}"><div class="w">${cab(s[0],s[1],s[2])}${s[4].map(g=>`<div class="gr">${g[0]?`<h3>${g[0]}</h3>`:''}<ul class="list">${g[1].map(i=>row(i,s[1]+' '+g[0])).join('')}</ul></div>`).join('')}</div></section>`).join('');
+const tam=()=>{$$('#tam button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===S));$$('[data-pp]').forEach(e=>e.textContent=brl(c(P[e.dataset.pp][3][ti(S)])));$('#espP').textContent=`a partir de ${brl(c(Math.min(...PE.map(p=>p[3][ti(S)]))))}`};tam();
+$('#tam').addEventListener('click',e=>{const b=e.target.closest('button');if(b){S=b.dataset.t;db.set('tam',S);tam()}});
+$('#nav').innerHTML=[['pizzas','Pizzas'],...SEC.map(s=>[s[0],s[0]==='porcoes'?'Porções':s[0]==='tapiocas'?'Tapiocas e caldos':s[1]])].map(a=>`<a href="#${a[0]}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[a[0]]}</svg>${a[1]}</a>`).join('');
+const spy=new IntersectionObserver(es=>{for(const e of es)for(const a of $$('#nav a'))if(a.hash==='#'+e.target.id){if(e.isIntersecting){a.setAttribute('aria-current','true');const n=$('#nav');n.scrollTo({left:a.offsetLeft-20})}else a.removeAttribute('aria-current')}},{rootMargin:'-25% 0px -74%'});
+$$('main section').forEach(s=>spy.observe(s));
+$('#busca').addEventListener('input',e=>{const w=norm(e.target.value.trim()).split(/\s+/).filter(Boolean);let n=0;
+  $$('.it').forEach(l=>{l.hidden=!w.every(x=>l.dataset.q.includes(x));n+=!l.hidden});
+  $$('.gr').forEach(g=>g.hidden=!g.querySelector('.it:not([hidden])'));$$('main section').forEach(s=>s.hidden=!s.querySelector('.it:not([hidden])'));
+  $('.cats').hidden=$('#ban').hidden=!!w.length;$('#esp').open=!!w.length;aba();$('#nada').hidden=!!n;$('#nada').textContent=n?'':`Nada encontrado para “${e.target.value.trim()}”. Tente outro nome ou ingrediente.`});
+let topo=true;const aba=()=>{const b=$('#busca').value.trim()!=='';for(const[k,on]of[['#tI',topo&&!b],['#tB',b]])on?$(k).setAttribute('aria-current','true'):$(k).removeAttribute('aria-current')};
+const spyT=new IntersectionObserver(e=>{topo=e[0].isIntersecting;aba()});spyT.observe($('#ban'));aba();
+$('#tI').addEventListener('click',()=>{$('#busca').value='';$('#busca').dispatchEvent(new Event('input'));scrollTo({top:0})});$('#tB').addEventListener('click',()=>{scrollTo({top:0,behavior:'instant'});$('#busca').focus()});
+
+/* horário */
+const hoje=()=>{if(!HORARIO)return null;const d=new Date(),m=d.getHours()*60+d.getMinutes(),x=d.getDay(),v=t=>{const[a,b]=t.split(':');return a*60+ +b},on=HORARIO[(x+6)%7];
+  if(on&&v(on[1])<=v(on[0])&&m<v(on[1]))return{a:true,t:`Aberto até ${on[1]}`};
+  const h=HORARIO[x];if(h&&m>=v(h[0])&&(v(h[1])<=v(h[0])||m<v(h[1])))return{a:true,t:`Aberto até ${h[1]}`};
+  for(let i=0;i<8;i++){const k=HORARIO[(x+i)%7];if(k&&(i||m<v(k[0])))return{a:false,t:`Fechado agora, abre ${i===0?'hoje':i===1?'amanhã':['domingo','segunda','terça','quarta','quinta','sexta','sábado'][(x+i)%7]} às ${k[0]}`}}return{a:false,t:'Fechado'}};
+const mh=()=>{const o=hoje();$('#hr').hidden=!o;if(o){$('#hr').textContent=o.t;$('#hr').classList.toggle('on',o.a)}$('#avi').hidden=!o||o.a;if(o&&!o.a)$('#avi').textContent=`${o.t}. Você pode enviar o pedido e a loja responde quando abrir.`};mh();setInterval(mh,6e4);
+
+/* carrinho: guarda só referências, o preço sempre vem dos dados acima */
+let cart=db.get('cart',[]);cart=(Array.isArray(cart)?cart:[]).filter(l=>l&&l.q>0&&l.q<100&&(l.t==='p'?ti(l.s)>=0&&Array.isArray(l.f)&&l.f.length&&l.f.every(x=>P[x]):I[l.id]));
+const D={m:'e',p:'Pix',z:'',...db.get('dados',{})};
+const unit=l=>l.t==='p'?Math.max(...l.f.map(x=>c(P[x][3][ti(l.s)]))):c(I[l.id][3]);
+const nome=l=>l.t==='p'?`Pizza ${TAM[ti(l.s)][1]}`:I[l.id][1];
+const det=l=>l.t==='p'?(l.f.length>1?l.f.map(x=>`1/${l.f.length} ${P[x][1]}`).join(', '):P[l.f[0]][1]):(l.op||'');
+const sub=()=>cart.reduce((a,l)=>a+unit(l)*l.q,0);
+const zona=()=>ZONAS.find(z=>z[0]===D.z);
+const fee=()=>D.m==='r'?0:zona()?c(zona()[1]):null;
+const key=l=>JSON.stringify([l.t,l.id,l.s,l.f,l.op,l.o]);
+let tt;const toast=(m,desfaz)=>setTimeout(()=>{const t=$('#toast');($$('dialog[open]').pop()||document.body).append(t);t.textContent=m;
+  if(desfaz){const b=document.createElement('button');b.type='button';b.textContent='Desfazer';b.onclick=()=>{desfaz();t.classList.remove('on')};t.append(b)}
+  t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),desfaz?6000:2200)},30);
+const troca=(i,l)=>{cart.splice(i,1);const e=cart.find(x=>key(x)===key(l));if(e)e.q=Math.min(99,e.q+l.q);else cart.splice(i,0,l);paint();toast('Item atualizado')};
+const push=l=>{const e=cart.find(x=>key(x)===key(l));if(e)e.q=Math.min(99,e.q+l.q);else cart.push(l);paint();toast(`${nome(l)} no pedido`)};
+function paint(){
+  db.set('cart',cart);const n=cart.reduce((a,l)=>a+l.q,0),s=sub(),f=fee();
+  $('#cart').hidden=!n;$('#dk').classList.toggle('has',!!n);$('#cN').textContent=n;$('#cN').setAttribute('aria-label',`${n} ${n===1?'item':'itens'}`);$('#cT').textContent=brl(s);
+  $('#cL').innerHTML=$('#aL').innerHTML=n?cart.map((l,i)=>`<div class="ln"><div><b>${esc(nome(l))}</b>${det(l)?`<small>${esc(det(l))}</small>`:''}${l.o?`<small>Obs.: ${esc(l.o)}</small>`:''}</div><div class="pe"><span class="tag">${brl(unit(l)*l.q)}</span><button class="ed" type="button" data-ed="${i}" aria-label="Editar ${esc(nome(l))}">Editar</button></div><div class="qt"><button type="button" data-d="-1" data-i="${i}" aria-label="${l.q>1?'Diminuir':'Remover'} ${esc(nome(l))}">−</button><output>${l.q}</output><button type="button" data-d="1" data-i="${i}" aria-label="Aumentar ${esc(nome(l))}">+</button></div></div>`).join(''):'<p>Escolha um item do cardápio para começar.</p>';
+  const tem=x=>cart.some(l=>l.t==='i'&&x.test(l.id)),up=!n?null:!tem(/^(r-|u-|cb-)/)?['Vai uma bebida?',['r-lata','r-2l','u-500']]:!tem(/^d-/)?['E uma sobremesa?',['d-pudim','d-trufa','d-cone']]:null;
+  $('#cU').innerHTML=$('#aU').innerHTML=up?`<h3>${up[0]}</h3><ul>${up[1].map(x=>row(I[x],'')).join('')}</ul>`:'';$('#aG').hidden=$('#aS').hidden=!n;
+  $('#cS').innerHTML=$('#aS').innerHTML=`<div><span>Itens</span><span>${brl(s)}</span></div><div><span>${D.m==='r'?'Retirada na loja':'Entrega'+(zona()?' em '+esc(D.z):'')}</span><span>${D.m==='r'?'Sem taxa':f===null?(D.z==='outra'?'A combinar':'Escolha a localidade'):brl(f)}</span></div><div class="T"><span>Total</span><span>${brl(s+(f||0))}${f===null?' + entrega':''}</span></div>`;
+  $$('#kM button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===D.m));$$('#kP button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===D.p));
+  $('#kE').hidden=D.m==='r';$('#kOut').hidden=D.z!=='outra';$('#kD').hidden=D.p!=='Dinheiro';$('#kPx').textContent=D.p==='Pix'?'A chave Pix é enviada pela loja na conversa.':D.p==='Cartão'?'Na maquininha, quando receber o pedido.':'';
+  $('#kZona').value=D.z;$$('#zs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===D.z));
+  $('#locS').textContent=D.m==='r'?'Como receber':zona()?`Entrega ${brl(c(zona()[1]))}`:'Entregar em';$('#locT').textContent=D.m==='r'?'Retirar na loja':D.z==='outra'?'Outra localidade':zona()?D.z:'Escolher local';
+}
+const save=()=>{db.set('dados',D);paint()};
+$('#zs').innerHTML=ZONAS.map(z=>`<button type="button" data-z="${esc(z[0])}"><span>${z[0]}</span><span class="tag">${brl(c(z[1]))}</span></button>`).join('')+'<button type="button" data-z="outra"><span>Outra localidade</span><span class="tag">A combinar</span></button>';
+$('#kZona').innerHTML='<option value="">Escolha sua localidade</option>'+ZONAS.map(z=>`<option value="${esc(z[0])}">${z[0]} · ${brl(c(z[1]))}</option>`).join('')+'<option value="outra">Outra localidade (taxa a combinar)</option>';
+$('#zs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;D.z=b.dataset.z;D.m='e';save();$('#dZ').close();toast(D.z==='outra'?'Taxa a combinar com a loja':`Entrega em ${D.z}: ${brl(c(zona()[1]))}`)});
+
+/* montar pizza */
+let B={s:'g',f:[]};const max=()=>TAM[ti(B.s)][3];
+const FL=[['Tradicionais',PZ],['Especiais',PE]];
+function pizza(msg=''){
+  const k=ti(B.s),n=B.f.length;
+  $('#pS').innerHTML=TAM.map(t=>`<button type="button" data-s="${t[0]}" aria-pressed="${t[0]===B.s}">${t[1]}<span>${t[2]} pedaços</span></button>`).join('');
+  const pt=a=>`${(46*Math.sin(a)).toFixed(2)} ${(-46*Math.cos(a)).toFixed(2)}`;
+  $('#pD').innerHTML='<circle r="51" fill="var(--up2)"/>'+(n<2?`<circle r="46" fill="${n?'var(--yel)':'none'}" stroke="var(--mut)" stroke-dasharray="${n?0:'4 5'}" stroke-width="${n?0:1.5}"/>`:B.f.map((x,i)=>`<path d="M0 0L${pt(i*2*Math.PI/n)}A46 46 0 0 1 ${pt((i+1)*2*Math.PI/n)}Z" fill="${['var(--yel)','oklch(.62 .17 32)','var(--ink)'][i]}" stroke="var(--up2)" stroke-width="3"/>`).join(''));
+  $('#pL').innerHTML=B.f.map((x,i)=>`<li style="color:${['var(--yel)','oklch(.74 .13 34)','var(--ink)'][i]}"><button type="button" data-rm="${x}" aria-label="Tirar ${P[x][1]}">${n>1?`1/${n} `:''}${P[x][1]}<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8"/></svg></button></li>`).join('');
+  $('#pH').textContent=msg||(!n?`Escolha até ${max()} sabores abaixo.`:n<max()?`Cabe mais ${max()-n} ${max()-n===1?'sabor':'sabores'}.`:'Sabores completos.');
+  $$('#pF .op').forEach(o=>{const on=B.f.includes(o.dataset.f);o.setAttribute('aria-checked',on);o.setAttribute('aria-disabled',!on&&n>=max());o.querySelector('.tag').textContent=brl(c(P[o.dataset.f][3][k]))});
+  $('#pA').textContent=n?`${B.i>=0?'Salvar':'Adicionar'} ${brl(unit({t:'p',s:B.s,f:B.f})*(B.i>=0?cart[B.i].q:1))}`:'Escolha um sabor';
+}
+$('#pF').innerHTML=FL.map(g=>`<div><h3>${g[0]}</h3>`+g[1].map(p=>`<button type="button" class="op" role="checkbox" data-f="${p[0]}"><span><b>${p[1]}</b><small>${p[2]}</small></span><span class="tag"></span></button>`).join('')+'</div>').join('');
+const fil=()=>{const w=norm($('#pB').value.trim()).split(/\s+/).filter(Boolean);let n=0;$$('#pF .op').forEach(o=>{const p=P[o.dataset.f],t=norm(p[1]+' '+p[2]);o.hidden=!w.every(x=>t.includes(x));n+=!o.hidden});$$('#pF>div').forEach(d=>d.hidden=!d.querySelector('.op:not([hidden])'));$('#pN').hidden=!!n};
+$('#pB').addEventListener('input',fil);$('#pL').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){B.f.splice(B.f.indexOf(b.dataset.rm),1);pizza()}});
+const openP=(f,s,i=-1)=>{const l=cart[i];B=l?{s:l.s,f:[...l.f],i}:{s:s||S,f:f?[f]:[],i:-1};$('#dPh').textContent=l?'Editar pizza':'Monte sua pizza';$('#pO').value=l?.o||'';$('#pB').value='';fil();pizza();$('#dP').showModal();$('#dP .bd').scrollTop=0};
+$('#pS').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;B.s=b.dataset.s;const cut=B.f.splice(max());pizza(cut.length?`${TAM[ti(B.s)][1]} leva até ${max()} sabores. ${P[cut[0]][1]} saiu.`:'');$(`#pS [data-s=${B.s}]`).focus()});
+$('#pF').addEventListener('click',e=>{const b=e.target.closest('.op');if(!b)return;const x=b.dataset.f,i=B.f.indexOf(x);if(i>=0)B.f.splice(i,1);else if(B.f.length>=max()){const m=`${TAM[ti(B.s)][1]} leva até ${max()} sabores. Desmarque um para trocar.`;pizza(m);$('#pA').textContent=`Máximo de ${max()} sabores`;setTimeout(()=>pizza(),1800);return}else B.f.push(x);pizza()});
+$('#pA').addEventListener('click',()=>{if(!B.f.length)return;const l={t:'p',s:B.s,f:[...B.f],o:$('#pO').value.trim(),q:B.i>=0?cart[B.i].q:1};B.i>=0?troca(B.i,l):push(l);$('#dP').close()});
+
+/* item */
+let T={};
+const item=()=>{const i=I[T.id];$('#iO').innerHTML=i[4]?'<h3>Escolha uma opção</h3>'+i[4].map(o=>`<button type="button" class="op r" role="radio" aria-checked="${T.op===o}" data-o="${esc(o)}"><span><b>${o}</b></span></button>`).join(''):'';$('#iQ').textContent=T.q;$('#iA').textContent=i[4]&&!T.op?'Escolha uma opção':`${T.i>=0?'Salvar':'Adicionar'} ${brl(c(i[3])*T.q)}`};
+const openI=(id,x=-1)=>{const i=I[id],l=cart[x];T={id,q:l?l.q:1,op:l?.op||'',i:x};$('#iH').textContent=i[1];$('#iD').textContent=rep(i)?'':i[2];$('#iB').value=l?.o||'';$('#iB').placeholder=i[5]?'Ex.: guaraná':'Ex.: sem cebola';if(i[5]==='Qual sabor?')$('#iB').placeholder='Ex.: uva';$('#iBl').textContent=i[5]||'Observação';item();$('#dI').showModal()};
+$('#iO').addEventListener('click',e=>{const b=e.target.closest('.op');if(b){T.op=b.dataset.o;item()}});
+$('#iM').addEventListener('click',()=>{T.q=Math.max(1,T.q-1);item()});$('#iP').addEventListener('click',()=>{T.q=Math.min(99,T.q+1);item()});
+$('#iA').addEventListener('click',()=>{if(I[T.id][4]&&!T.op)return;const l={t:'i',id:T.id,op:T.op,o:$('#iB').value.trim(),q:T.q};T.i>=0?troca(T.i,l):push(l);$('#dI').close()});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b){if(e.target.matches('dialog'))e.target.close();return}
+  if('x'in b.dataset)b.closest('dialog').close();else if('zona'in b.dataset)$('#dZ').showModal();else if('ped'in b.dataset){if(!cart.length){toast('Seu pedido ainda está vazio');return}abre(1)}else if(b.dataset.ed){const l=cart[b.dataset.ed];l.t==='p'?openP('','',+b.dataset.ed):openI(l.id,+b.dataset.ed)}else if(b.dataset.d)qtd(b);else if('pz'in b.dataset)openP(b.dataset.pz,b.dataset.s);else if(b.dataset.it)openI(b.dataset.it);
+  else if(b.dataset.add){const i=I[b.dataset.add];i[4]||i[5]?openI(i[0]):push({t:'i',id:i[0],op:'',o:'',q:1})}});
+
+/* fechar pedido */
+const F={Nome:'nome',Local:'local',Rua:'rua',Num:'num',Ref:'ref',Troco:'troco'};
+for(const k in F){const el=$('#k'+k);el.value=D[F[k]]||'';el.addEventListener('input',()=>{D[F[k]]=el.value;db.set('dados',D);if(el.ariaInvalid==='true')check()})}
+
+function qtd(b){const i=+b.dataset.i,l=cart[i];l.q=Math.min(99,l.q+ +b.dataset.d);
+  if(l.q<1){cart.splice(i,1);paint();if(!cart.length)$('#dC').close();toast(`${nome(l)} saiu do pedido`,()=>{cart.splice(i,0,{...l,q:1});paint()})}else paint()}
+const passo=n=>{$('#c1').hidden=$('#nx').hidden=n===2;$('#c2').hidden=$('#send').hidden=$('#bk').hidden=n===1;$('#cH').textContent=n===1?'Seu pedido':'Entrega e pagamento';$('#dC .bd').scrollTop=0};
+const abre=n=>{paint();passo(n);$('#dC').showModal();$('#dC .bd').scrollTop=0};
+$('#nx').addEventListener('click',()=>passo(2));$('#bk').addEventListener('click',()=>passo(1));$('#aG').addEventListener('click',()=>abre(2));
+$('#kM').addEventListener('click',e=>{const b=e.target.closest('button');if(b){D.m=b.dataset.m;save()}});
+$('#kP').addEventListener('click',e=>{const b=e.target.closest('button');if(b){D.p=b.dataset.p;save()}});
+$('#kZona').addEventListener('change',e=>{D.z=e.target.value;save();if($('#kZona').ariaInvalid==='true')check()});
+const troco=()=>{const v=(D.troco||'').replace(/[^\d,.]/g,'').replace(/\.(?=\d{3})/g,'').replace(',','.');return v?c(+v):0};
+function check(){
+  const e={},ent=D.m==='e',v=k=>(D[k]||'').trim();
+  if(!v('nome'))e.Nome='Escreva seu nome.';
+  if(ent){if(!D.z)e.Zona='Escolha a localidade.';if(D.z==='outra'&&!v('local'))e.Local='Escreva a localidade.';if(!v('rua'))e.Rua='Escreva a rua ou estrada.'}
+  if(D.p==='Dinheiro'&&v('troco')){const t=troco(),tot=sub()+(fee()||0);if(!t||t<tot)e.Troco=`O valor precisa cobrir ${brl(tot)}.`}
+  for(const k of['Nome','Zona','Local','Rua','Troco']){$('#e'+k).textContent=e[k]||'';$('#k'+k).ariaInvalid=e[k]?'true':'false'}
+  return Object.keys(e)[0];
+}
+const msg=()=>{const f=fee(),s=sub(),v=k=>(D[k]||'').trim().replace(/\s+/g,' '),L=['*Pedido Lucas Mix*',''];
+  for(const l of cart){L.push(`*${l.q}x ${nome(l)}* ${brl(unit(l)*l.q)}`);if(det(l))L.push(...(l.t==='p'&&l.f.length>1?l.f.map(x=>`   1/${l.f.length} ${P[x][1]}`):[`   ${det(l)}`]));if(l.o)L.push(`   Obs.: ${l.o.replace(/\s+/g,' ')}`)}
+  L.push('',`Itens: ${brl(s)}`,D.m==='r'?'Retirada na loja':`Entrega: ${f===null?'a combinar':brl(f)}`,`*Total: ${brl(s+(f||0))}${f===null?' + entrega':''}*`,'',`*Nome:* ${v('nome')}`);
+  if(D.m==='e'){L.push(`*Localidade:* ${D.z==='outra'?v('local'):D.z}`,`*Endereço:* ${v('rua')}, ${v('num')||'s/n'}`);if(v('ref'))L.push(`*Referência:* ${v('ref')}`)}
+  L.push(`*Pagamento:* ${D.p}${D.p==='Dinheiro'?(troco()?`, troco para ${brl(troco())}`:', sem troco'):''}`);return L.join('\n')};
+$('#send').addEventListener('click',e=>{const bad=cart.length?check():'Nome';if(bad){e.preventDefault();$('#k'+bad).focus();return}
+  const m=msg();e.currentTarget.href=`https://wa.me/${FONE}?text=${encodeURIComponent(m)}`;$('#fT').value=m;setTimeout(()=>{$('#dC').close();$('#dF').showModal()},300)});
+$('#fC').addEventListener('click',()=>{const t=$('#fT');t.select();navigator.clipboard?.writeText(t.value).then(()=>{$('#fC').textContent='Copiado';setTimeout(()=>$('#fC').textContent='Copiar',1800)}).catch(()=>{$('#fC').textContent='Texto selecionado'})});
+$('#fN').addEventListener('click',()=>{cart=[];paint();$('#dF').close()});
+$('#priv').addEventListener('click',()=>$('#dV').showModal());
+$('#vD').addEventListener('click',()=>{db.del('cart');db.del('dados');cart=[];for(const k in D)delete D[k];Object.assign(D,{m:'e',p:'Pix',z:''});for(const k in F)$('#k'+k).value='';paint();$('#dV').close();toast('Dados apagados')});
+paint();
+}
+</script>
+</body>
+</html>
