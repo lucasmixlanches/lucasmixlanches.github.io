@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Lucas Mix | Cardápio e pedidos</title>
-<meta name="claude:search" content="Cardápio digital da Lucas Mix com pedido pelo WhatsApp. A pessoa monta a pizza por tamanho e sabores, escolhe lanches, salgados, pastéis, tapiocas, bebidas e sobremesas, vê a taxa de entrega da localidade e envia o pedido pronto. Visual escuro e suave de aplicativo, com o pedido ao lado no computador, com cartões arredondados e botões amarelos. Parecido com aplicativos de delivery.">
+<meta name="claude:search" content="Cardápio digital da Lucas Mix com pedido pelo WhatsApp. A pessoa monta a pizza por tamanho e sabores, escolhe lanches, salgados, pastéis, tapiocas, bebidas e sobremesas, vê a taxa de entrega da localidade e envia o pedido pronto. Visual suave de aplicativo, em tema claro ou escuro, com o pedido ao lado no computador, com cartões arredondados e botões amarelos. Parecido com aplicativos de delivery.">
 <meta name="description" content="Peça na Lucas Mix pelo WhatsApp: pizzas a partir de R$ 40,00, hambúrgueres, pastéis, salgados, tapiocas, porções, bebidas e sobremesas. Entrega em 20 localidades.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
@@ -22,18 +22,28 @@
 <link rel="preload" href="fonts/rh-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="img/icon-192.png">
+<script>
+/* tema: segue o sistema, a não ser que a pessoa escolha */
+{const m=matchMedia('(prefers-color-scheme:light)'),k='lm_tema',e=document.documentElement;let t='';try{t=localStorage.getItem(k)||''}catch{}
+const p=()=>{const c=t||(m.matches?'l':'d');e.dataset.t=c;document.querySelector('meta[name=theme-color]').content=c==='l'?'#f3f2f2':'#0f0d0b';dispatchEvent(new Event('tema'))};
+window.TEMA={get modo(){return t},get cor(){return e.dataset.t},poe(v){t=v;try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch{}p()},troca(){const n=e.dataset.t==='l'?'d':'l';this.poe(n===(m.matches?'l':'d')?'':n)}};
+m.addEventListener?.('change',p);p()}
+</script>
 <style>
 /* Uma família só (Red Hat), superfícies neutras quentes e o amarelo da logo reservado para as ações */
 @font-face{font-family:"RH Display";src:url(fonts/rh-display.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"RH Text";src:url(fonts/rh-text.woff2) format("woff2");font-weight:300 700;font-display:swap}
-:root{color-scheme:dark;--bg:oklch(.165 .005 60);--up:oklch(.238 .007 60);--up2:oklch(.295 .009 60);--ink:oklch(.955 .006 80);--mut:oklch(.735 .012 75);--yel:oklch(.85 .155 86);--dark:oklch(.2 .02 60);--red:oklch(.4 .135 24);--p:18px;--line:color-mix(in oklch,var(--ink) 9%,transparent);--dsp:"RH Display","Avenir Next",system-ui,sans-serif}
+:root{color-scheme:dark;--bg:oklch(.165 .005 60);--up:oklch(.238 .007 60);--up2:oklch(.295 .009 60);--ink:oklch(.955 .006 80);--mut:oklch(.735 .012 75);--on:var(--dark);--ac:var(--yel);--t1:var(--yel);--t2:oklch(.74 .13 34);--ok:oklch(.76 .16 148);--hs:0;--s1:.33 .062;--s2:.235 .022;--so:.5;--line:color-mix(in oklch,var(--ink) 9%,transparent);
+--yel:oklch(.85 .155 86);--dark:oklch(.2 .02 60);--red:oklch(.4 .135 24);--p:18px;--dsp:"RH Display","Avenir Next",system-ui,sans-serif}
+/* tema claro: página cinza bem leve, cartões brancos, vinho no lugar do amarelo nos textos */
+:root[data-t=l]{color-scheme:light;--bg:oklch(.962 .002 40);--up:oklch(1 0 0);--up2:oklch(.936 .004 40);--ink:oklch(.225 .012 40);--mut:oklch(.485 .012 45);--on:oklch(.985 .002 60);--ac:oklch(.43 .15 24);--t1:oklch(.51 .105 72);--t2:oklch(.51 .17 32);--ok:oklch(.6 .15 148);--hs:26;--s1:.915 .046;--s2:.965 .014;--so:.22;--line:color-mix(in oklch,var(--ink) 13%,transparent)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{scroll-padding-top:74px;scroll-behavior:smooth;scrollbar-gutter:stable}html:has(dialog[open]){overflow:hidden}.bd{overscroll-behavior:contain}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.45 "RH Text","Avenir Next",system-ui,sans-serif;overflow-x:clip;padding-bottom:170px}
 h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}h1,h2,h3{font-family:var(--dsp);font-weight:600;line-height:1.15;letter-spacing:-.012em;text-wrap:balance}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
 a{color:inherit}.w{width:min(1120px,100% - 32px);margin-inline:auto}[hidden]{display:none!important}
-:focus-visible{outline:2px solid var(--yel);outline-offset:3px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
 svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .tag{font-family:var(--dsp);font-weight:600;white-space:nowrap;flex:none}
 .cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border-radius:16px;background:var(--yel);color:var(--dark);font-family:var(--dsp);font-weight:650;font-size:16px;text-decoration:none;text-align:center}
@@ -48,13 +58,14 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .top{padding-top:12px}.top .r{display:flex;align-items:center;justify-content:space-between;gap:14px}
 .top .r img{width:116px;height:auto;display:block}
 .loc{display:flex;align-items:center;gap:9px;min-height:46px;padding:6px 15px 6px 12px;border-radius:15px;background:var(--up);max-width:230px}
-.loc svg{color:var(--yel)}.loc small{display:block;color:var(--mut);font-size:13px;line-height:1.2}.loc b{display:block;font-weight:600;font-size:15px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.top h1{font-size:clamp(23px,3.6vw,34px);margin:10px 0 10px}
+.loc svg{color:var(--ac)}.loc small{display:block;color:var(--mut);font-size:13px;line-height:1.2}.loc b{display:block;font-weight:600;font-size:15px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top h1{font-size:clamp(23px,3.6vw,34px);margin:4px 0 10px}
 .se{position:relative;display:block;margin:0}.se svg{position:absolute;left:16px;top:12px;color:var(--mut)}
 .se input{width:100%;height:48px;border:1px solid var(--line);border-radius:16px;background:var(--up);padding:0 16px 0 50px;font-size:16px}.se input::placeholder{color:var(--mut);opacity:1}
-.hr{display:flex;align-items:center;gap:8px;margin-top:8px;color:var(--mut);font-size:15px}.hr::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mut)}.hr.on::before{background:oklch(.76 .16 148)}
+.sb{display:flex;align-items:center;margin:2px -10px 0 0}.sb button{display:flex;align-items:center;justify-content:center;gap:7px;min-width:44px;min-height:44px;color:var(--mut);font-size:15px;flex:none}.sb button:hover{color:var(--ink)}.sb svg{width:22px;height:22px}.sb button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#tm{margin-left:0}.sb [data-comp]{margin-left:auto}:root[data-t=l] .so,:root:not([data-t=l]) .lu{display:none}@media(min-width:600px){.sb button span{position:static;width:auto;height:auto;clip-path:none}.sb [data-comp]{padding:0 10px}}
+.hr{display:flex;align-items:center;gap:8px;line-height:1.3;color:var(--mut);font-size:15px}.hr::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--mut)}.hr.on::before{background:var(--ok)}
 .rep{display:flex;align-items:center;gap:12px;width:100%;margin-top:10px;padding:9px 9px 9px var(--p);border-radius:16px;background:var(--up)}.rep>span:first-child{flex:1}.rep b{display:block;font:600 15.5px/1.25 var(--dsp)}.rep small{display:block;color:var(--mut);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rep .cta{min-height:44px;padding:5px 15px;border-radius:13px;font-size:15px}
-.ban{display:grid;grid-template-columns:minmax(0,1fr) 40%;align-items:center;width:100%;margin-top:10px;border-radius:22px;background:var(--red);overflow:hidden;position:relative;min-height:122px}
+.ban{--ink:oklch(.955 .006 80);color:var(--ink);display:grid;grid-template-columns:minmax(0,1fr) 40%;align-items:center;width:100%;margin-top:10px;border-radius:22px;background:var(--red);overflow:hidden;position:relative;min-height:122px}
 .ban>span{padding:14px 0 14px var(--p);display:block}.ban b{display:block;font:600 clamp(20px,3.2vw,32px)/1.12 var(--dsp);letter-spacing:-.012em}.ban em{display:block;text-wrap:balance;font-style:normal;margin:3px 0 10px;font-size:15px;color:color-mix(in oklch,var(--ink) 84%,var(--red))}
 .ban .cta{min-height:38px;padding:5px 16px;border-radius:13px;font-size:15px}
 .ban img{position:absolute;width:min(330px,50%);height:auto;right:-12%;top:50%;translate:0 -50%}
@@ -63,7 +74,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 <header class="top"><div class="w">
   <div class="r"><img src="img/logo-nome.webp" width="400" height="226" alt="Lucas Mix">
   <button class="loc" type="button" data-zona><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span><small id="locS">Entregar em</small><b id="locT">Escolher local</b></span></button></div>
-  <p class="hr" id="hr" hidden></p>
+  <div class="sb"><p class="hr" id="hr" hidden></p><button type="button" data-comp><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14.500V3.800M8 7.500l4-4 4 4M5.500 12v6.500a1.500 1.500 0 0 0 1.500 1.500h10a1.500 1.500 0 0 0 1.500-1.500V12"/></svg><span>Compartilhar</span></button><button type="button" id="tm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path class="lu" d="M19.500 14.300A8 8 0 0 1 9.700 4.500a8 8 0 1 0 9.800 9.800z"/><path class="so" d="M12 8.200a3.800 3.800 0 1 0 0 7.600 3.800 3.800 0 0 0 0-7.600zM12 3v1.600M12 19.400V21M3 12h1.600M19.400 12H21M5.600 5.600l1.200 1.200M17.200 17.200l1.200 1.200M18.400 5.600l-1.200 1.200M6.800 17.200l-1.200 1.200"/></svg></button></div>
   <h1>O que vai ser hoje?</h1>
   <label class="se" for="busca"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><input id="busca" enterkeyhint="search" type="search" placeholder="Buscar sabor ou ingrediente" aria-label="Buscar no cardápio" autocomplete="off"></label>
   <button class="rep" type="button" id="rep" hidden><span><b>Pedir de novo</b><small id="repT"></small></span><span class="cta b">Repetir</span></button>
@@ -74,12 +85,12 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .cats{position:sticky;top:0;z-index:5;background:color-mix(in oklch,var(--bg) 94%,transparent);backdrop-filter:blur(14px);margin-top:6px}
 .cats nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:10px;padding-inline:max(16px,(100vw - 1120px)/2)}
 .cats a{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 13px 0 10px;border-radius:14px;background:var(--up);text-decoration:none;font-weight:500;font-size:15px}
-.cats svg,.cats img{color:var(--mut);width:23px;height:23px;object-fit:contain}.cats a[aria-current]{background:var(--ink);color:var(--dark)}.cats a[aria-current] svg{color:var(--dark)}
+.cats svg,.cats img{color:var(--mut);width:23px;height:23px;object-fit:contain}.cats a[aria-current]{background:var(--ink);color:var(--on)}.cats a[aria-current] svg{color:var(--on)}
 main section{padding-top:16px}main section:first-child{padding-top:8px}
 .sh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:10px}.sh.pz img{width:88px;height:62px;object-fit:contain;flex:none}.sh h2{font-size:clamp(23px,3vw,29px)}.sh p{color:var(--mut);margin-top:4px;max-width:52ch}
-.sh.as{position:relative;margin:20px 0 10px;min-height:116px;padding:16px 46% 16px var(--p);border-radius:22px;background:linear-gradient(100deg in oklch,oklch(.33 .062 var(--h)),oklch(.235 .022 var(--h)));box-shadow:inset 0 0 0 1px color-mix(in oklch,var(--ink) 7%,transparent)}
+.sh.as{position:relative;margin:20px 0 10px;min-height:116px;padding:16px 46% 16px var(--p);border-radius:22px;background:linear-gradient(100deg in oklch,oklch(var(--s1) min(var(--h) + var(--hs),80)),oklch(var(--s2) min(var(--h) + var(--hs),80)));box-shadow:inset 0 0 0 1px color-mix(in oklch,var(--ink) 7%,transparent)}
 .sh.as h2{font-size:clamp(20.5px,6.4vw,25px);line-height:1.08}.sh.as p{margin-top:7px;font-size:14.5px;line-height:1.35;color:color-mix(in oklch,var(--ink) 76%,transparent)}.sh.as p b{font:600 15px var(--dsp);color:var(--ink);white-space:nowrap}
-.sh.as img{position:absolute;right:10px;bottom:9px;width:47%;max-width:205px;height:128px;object-fit:contain;object-position:right bottom;filter:drop-shadow(0 9px 9px oklch(.1 .01 50/.5))}
+.sh.as img{position:absolute;right:10px;bottom:9px;width:47%;max-width:205px;height:128px;object-fit:contain;object-position:right bottom;filter:drop-shadow(0 9px 9px oklch(.1 .01 50/var(--so)))}
 @media(min-width:800px){.sh.as{min-height:138px;margin-top:34px}.sh.as h2{font-size:32px}.sh.as p{font-size:16px}.sh.as p b{font-size:17px}.sh.as img{right:30px;bottom:12px;height:164px;max-width:270px}}
 main h3{font-size:17px;color:var(--mut);font-weight:500;letter-spacing:0;margin:16px 0 8px}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:7px}
@@ -87,16 +98,16 @@ summary{display:flex;justify-content:space-between;align-items:center;gap:12px;m
 .it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--up);border-radius:16px;padding:8px 8px 8px var(--p)}
 .it .o{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:center;min-height:44px}
 .it b{display:block;font:600 16.5px/1.25 var(--dsp)}.it small{display:block;font-size:14px;color:var(--mut);line-height:1.35;margin-top:2px}.it .tag{font-size:15.5px}
-.it .add{width:44px;height:44px;border-radius:14px;background:var(--up2);color:var(--yel);display:grid;place-items:center;transition:background .15s}.it .add:hover{background:var(--yel);color:var(--dark)}
+.it .add{width:44px;height:44px;border-radius:14px;background:var(--up2);color:var(--ac);display:grid;place-items:center;transition:background .15s}.it .add:hover{background:var(--yel);color:var(--dark)}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:var(--up);border-radius:18px;padding:4px}
 .seg button{min-height:50px;border-radius:14px;text-align:center;font-weight:600;padding:7px 4px;line-height:1.25;color:var(--mut)}.seg button span{display:block;font-weight:400;font-size:13.5px}
-.seg [aria-pressed=true]{background:var(--ink);color:var(--dark)}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--on)}
 #nada{padding-block:60px;text-align:center;color:var(--mut)}
 a.geo{text-decoration:none;color:var(--ink)}.geo[hidden]{display:none}footer{margin-top:52px;padding-block:36px 22px;border-top:1px solid var(--line);color:var(--mut);font-size:14.5px}
-.fa img{width:200px;height:auto;display:block}.fa p{margin:20px 0 0;font:500 30px/1.14 var(--dsp);letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
-.fl{list-style:none;margin:24px 0 0;padding:0}.fl li{border-top:1px solid var(--line)}.fl a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 0;color:var(--mut);text-decoration:none}.fl b{font:500 18px/1.3 var(--dsp);color:var(--ink);transition:color .15s}.fl a:hover b{color:var(--yel)}.fl span{flex:none}
-footer .le{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;border-top:1px solid var(--line);padding-top:10px}footer .le>*{display:inline-flex;align-items:center;gap:.35em;min-height:44px}footer .le a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;letter-spacing:.02em;text-decoration:none}footer .le button:hover,footer .le a:hover{color:var(--yel)}
-@media(min-width:760px){footer .w{display:grid;grid-template-columns:auto minmax(0,460px);justify-content:space-between;gap:0 48px;align-items:end}.fl{margin:0}footer .le{grid-column:1/-1;margin-top:0}footer .by{margin-left:auto}.fa{padding-bottom:16px}}
+[data-t=l] .fa img{filter:invert(1)}.fa img{width:200px;height:auto;display:block}.fa p{margin:20px 0 0;font:500 30px/1.14 var(--dsp);letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.fl{list-style:none;margin:24px 0 0;padding:0}.fl li{border-top:1px solid var(--line)}.fl a,.fl button{width:100%;display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 0;color:var(--mut);text-decoration:none}.fl b{font:500 18px/1.3 var(--dsp);color:var(--ink);transition:color .15s}.fl a:hover b,.fl button:hover b{color:var(--ac)}.fl span{flex:none}
+.te{display:flex;align-items:center;flex-wrap:wrap;gap:0 18px;border-top:1px solid var(--line);padding:6px 0}.te span{margin-right:auto}.te button{min-height:44px;color:var(--mut)}.te [aria-pressed=true]{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--ac);text-decoration-thickness:2px;text-underline-offset:6px}.te button:hover{color:var(--ink)}footer .le{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;border-top:1px solid var(--line);padding-top:10px}footer .le>*{display:inline-flex;align-items:center;gap:.35em;min-height:44px}footer .le a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;letter-spacing:.02em;text-decoration:none}footer .le button:hover,footer .le a:hover{color:var(--ac)}
+@media(min-width:760px){footer .w{display:grid;grid-template-columns:auto minmax(0,460px);justify-content:space-between;gap:0 48px;align-items:end}.fl{margin:0}.te,footer .le{grid-column:1/-1;margin-top:0}.te{justify-content:flex-start}.te span{margin-right:6px}footer .by{margin-left:auto}.fa{padding-bottom:16px}}
 </style>
 <div class="lay"><div>
 <div class="cats"><nav aria-label="Categorias" id="nav"></nav></div>
@@ -106,7 +117,9 @@ footer .le{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;border-top:
 <footer><div class="w"><div class="fa"><img src="img/logo-linha.webp" width="640" height="663" alt="Lucas Mix" loading="lazy"><p>Terça a domingo,<br>das 7h às 22h</p></div>
   <ul class="fl"><li><a href="https://wa.me/5575991983994" target="_blank" rel="noopener"><b>(75) 9 9198-3994</b><span>WhatsApp</span></a></li>
   <li><a href="https://www.instagram.com/lucasmixlanches_11/" target="_blank" rel="noopener"><b>@lucasmixlanches_11</b><span>Instagram</span></a></li>
-  <li><a href="https://www.google.com/maps/search/?api=1&amp;query=-10.832849,-38.862673" target="_blank" rel="noopener"><b>Como chegar</b><span>Tucano, BA</span></a></li></ul>
+  <li><a href="https://www.google.com/maps/search/?api=1&amp;query=-10.832849,-38.862673" target="_blank" rel="noopener"><b>Como chegar</b><span>Tucano, BA</span></a></li>
+  <li><button type="button" data-comp><b>Compartilhar cardápio</b><span>Enviar link</span></button></li></ul>
+  <div class="te" id="te" role="group" aria-label="Tema do site"><span>Tema</span><button type="button" data-tm="">Do sistema</button><button type="button" data-tm="l">Claro</button><button type="button" data-tm="d">Escuro</button></div>
   <div class="le"><button type="button" id="priv">Privacidade e termos</button><span>Imagens ilustrativas</span><span class="by">Feito por <a href="https://impressou.tallisdocarmo.com.br" target="_blank" rel="noopener">IMPRESSOU</a></span></div></div></footer>
 
 <style>
@@ -120,7 +133,7 @@ footer .le{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;border-top:
 .lay{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}.lay .w{width:100%}.cats nav{padding-inline:0;flex-wrap:wrap;gap:4px}.cats a{padding-inline:10px;font-size:14.5px}.cats a svg{display:none}html{scroll-padding-top:66px}}@media(min-width:1000px) and (max-width:1279px){html{scroll-padding-top:112px}}@media(min-width:1000px){
 aside{display:flex;flex-direction:column;position:sticky;top:12px;margin-top:12px;max-height:calc(100dvh - 24px);background:var(--up);border-radius:22px;padding:20px}aside h2{font-size:21px;margin-bottom:12px}aside .sc{overflow-y:auto;flex:1}aside .ln{background:none;padding-inline:0;border-radius:0;border-bottom:1px solid var(--line);margin:0}aside .cta{margin-top:16px;width:100%}aside .sc>p{color:var(--mut)}}
 .up{margin-top:14px}.up h3{margin:0 0 8px;font-size:16px;color:var(--ink)}.up .it{margin-bottom:6px}aside .up .it,dialog .up .it{background:var(--up2)}aside .up .add,dialog .up .add{background:var(--up)}
-.ed{color:var(--yel);font-size:14.5px;font-weight:500;min-height:44px;padding:0 12px;margin-block:-11px}.pe{display:flex;align-items:center;gap:4px}#c2 h3:first-of-type{margin-top:6px}
+.ed{color:var(--ac);font-size:14.5px;font-weight:500;min-height:44px;padding:0 12px;margin-block:-11px}.pe{display:flex;align-items:center;gap:4px}#c2 h3:first-of-type{margin-top:6px}
 .sel{position:sticky;top:-4px;z-index:2;background:var(--bg);padding-block:4px 8px}.sel .in{margin-top:8px;min-height:46px}.pv li button{min-height:30px;color:inherit;display:inline-flex;gap:7px;align-items:center}.pv li svg{width:14px;height:14px;opacity:.75}
 .av{background:var(--up);border-radius:14px;padding:11px 14px;margin-top:12px;font-size:15px;color:var(--ink)!important}
 dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(580px,100%);max-width:none;max-height:92dvh;border-radius:26px;margin:auto;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
@@ -136,14 +149,14 @@ dialog header{display:flex;justify-content:space-between;align-items:center;gap:
 .op b{font-weight:600}.op small{display:block;color:var(--mut);font-size:14px}.op[aria-disabled=true]{opacity:.45}.op .tag{font-size:15px}
 dialog h3{font-size:16px;margin:24px 0 8px}
 label{display:block;font-weight:500;font-size:15px;margin-top:14px}.in{display:block;width:100%;margin-top:6px;min-height:50px;border-radius:14px;border:1px solid color-mix(in oklch,var(--ink) 17%,transparent);background:var(--up);padding:12px 14px;font-size:16px;font-weight:400}.in::placeholder{color:var(--mut);opacity:1}
-.in[aria-invalid=true]{border-color:var(--yel)}.er{color:var(--yel);font-size:14px;font-weight:500;display:block;margin-top:4px}.er:empty{display:none}
+.in[aria-invalid=true]{border-color:var(--ac)}.er{color:var(--ac);font-size:14px;font-weight:500;display:block;margin-top:4px}.er:empty{display:none}
 .two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
 .qt{display:flex;align-items:center;background:var(--up2);border-radius:14px;flex:none}.qt button{width:42px;height:44px;text-align:center;font-size:20px}.qt output{min-width:20px;text-align:center;font-weight:600}
 .ln{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 14px;padding:13px 14px;background:var(--up);border-radius:18px;margin-bottom:8px;align-items:center}.ln small{display:block;color:var(--mut);font-size:14.5px}.ln .qt{grid-column:2;grid-row:1/3}.ln b{font:600 16px/1.3 var(--dsp)}.ln .tag{font-size:15px}
 .tt{display:grid;gap:7px;margin-top:20px;color:var(--mut)}.tt div{display:flex;justify-content:space-between;gap:12px}.tt span:last-child{flex:none;white-space:nowrap}.tt .T{font:650 20px var(--dsp);color:var(--ink);margin-top:5px}
-.ds{background:var(--bg);position:sticky;top:-4px;padding-block:8px;z-index:1}.ds .in{margin:0}.geo{display:flex;align-items:center;gap:11px;width:100%;min-height:52px;margin-top:12px;padding:8px 14px;border-radius:14px;background:var(--up);font-weight:600}.geo svg{color:var(--yel)}.geo small{display:block;font-weight:400;font-size:14px;color:var(--mut);line-height:1.3}.geo[data-ok]{box-shadow:inset 0 0 0 1.5px var(--yel)}#send svg{width:20px;height:20px;margin-right:9px;flex:none}#bk{padding-inline:15px}#nx:disabled,#aG:disabled{background:var(--up2);color:var(--mut);cursor:default}
-.zs button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;border-bottom:1px solid var(--line)}.zs button[aria-pressed=true]{color:var(--yel);font-weight:600}
-#toast{position:fixed;inset:auto 0 92px;margin:auto;width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--dark);font-weight:500;font-size:15px;padding:10px 18px;border-radius:14px;z-index:7;opacity:0;visibility:hidden;transition:opacity .2s;display:flex;align-items:center;gap:14px}#toast.on{opacity:1;visibility:visible}#toast button{font-weight:700;text-decoration:underline;min-height:32px}
+.ds{background:var(--bg);position:sticky;top:-4px;padding-block:8px;z-index:1}.ds .in{margin:0}.geo{display:flex;align-items:center;gap:11px;width:100%;min-height:52px;margin-top:12px;padding:8px 14px;border-radius:14px;background:var(--up);font-weight:600}.geo svg{color:var(--ac)}.geo small{display:block;font-weight:400;font-size:14px;color:var(--mut);line-height:1.3}.geo[data-ok]{box-shadow:inset 0 0 0 1.5px var(--ac)}#send svg{width:20px;height:20px;margin-right:9px;flex:none}#bk{padding-inline:15px}#nx:disabled,#aG:disabled{background:var(--up2);color:var(--mut);cursor:default}
+.zs button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;border-bottom:1px solid var(--line)}.zs button[aria-pressed=true]{color:var(--ac);font-weight:600}
+#toast{position:fixed;inset:auto 0 92px;margin:auto;width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--on);font-weight:500;font-size:15px;padding:10px 18px;border-radius:14px;z-index:7;opacity:0;visibility:hidden;transition:opacity .2s;display:flex;align-items:center;gap:14px}#toast.on{opacity:1;visibility:visible}#toast button{font-weight:700;text-decoration:underline;min-height:32px}
 @media(max-height:520px){.sel,.cats,.ds{position:static}dialog{max-height:100dvh}dialog header{padding-block:7px 5px}dialog .ft{padding-block:7px 9px}.ft .cta{min-height:44px}.dock>div{min-height:54px}.cart button{min-height:44px}html{scroll-padding-top:12px}}
 </style>
 <div class="dock"><div id="dk"><div class="tabs"><button type="button" id="tI"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2 12 4.5l8 6.7V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>Início</span></button><button type="button" id="tB"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>Buscar</span></button><button type="button" data-zona><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Entrega</span></button></div><div class="cart" id="cart" hidden><button type="button" data-ped><i id="cN"></i>Ver pedido<span id="cT"></span></button></div></div></div>
@@ -177,8 +190,12 @@ label{display:block;font-weight:500;font-size:15px;margin-top:14px}.in{display:b
   <div class="bd"><p>O pedido foi escrito para você no WhatsApp. Aperte enviar na conversa e espere a confirmação da Lucas Mix.</p><label for="fT">Se o WhatsApp não abriu, copie o pedido e mande para (75) 9 9198-3994</label><textarea class="in" id="fT" rows="9" readonly></textarea></div>
   <div class="ft"><button class="cta b" type="button" id="fC">Copiar</button><button class="cta" type="button" id="fN">Já enviei, limpar</button></div></dialog>
 
+<dialog id="dS" aria-labelledby="sH"><header><h2 id="sH">Compartilhar cardápio</h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header>
+  <div class="bd"><label for="sL">Link do cardápio</label><input class="in" id="sL" readonly></div>
+  <div class="ft"><button class="cta b" type="button" id="sC">Copiar link</button><a class="cta" id="sW" target="_blank" rel="noopener">WhatsApp</a></div></dialog>
+
 <dialog id="dV" aria-labelledby="vH"><header><h2 id="vH">Privacidade e termos</h2><button class="x" type="button" data-x aria-label="Fechar"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M3 3l12 12M15 3 3 15"/></svg></button></header>
-  <div class="bd"><h3>Seus dados</h3><p>Nome, endereço, itens e seu último pedido ficam guardados só neste aparelho. A localização só é lida quando você toca no botão, e não fica guardada. Os dados chegam à Lucas Mix quando você envia a mensagem no WhatsApp.</p><h3>Pedidos</h3><p>O pedido só vale depois da confirmação da loja na conversa. Disponibilidade, prazo e pagamento são combinados por lá. As imagens são ilustrativas.</p><h3>Bebida alcoólica</h3><p>Vinho é vendido somente para maiores de 18 anos.</p></div>
+  <div class="bd"><h3>Seus dados</h3><p>Nome, endereço, itens, último pedido e tema escolhido ficam guardados só neste aparelho. A localização só é lida quando você toca no botão, e não fica guardada. Os dados chegam à Lucas Mix quando você envia a mensagem no WhatsApp.</p><h3>Pedidos</h3><p>O pedido só vale depois da confirmação da loja na conversa. Disponibilidade, prazo e pagamento são combinados por lá. As imagens são ilustrativas.</p><h3>Bebida alcoólica</h3><p>Vinho é vendido somente para maiores de 18 anos.</p></div>
   <div class="ft"><button class="cta b" type="button" id="vD">Apagar meus dados deste aparelho</button></div></dialog>
 
 <script>
@@ -389,6 +406,16 @@ $('#kZona').innerHTML='<option value="">Escolha sua localidade</option>'+ZONAS.m
 $('#zB').addEventListener('input',e=>{const w=norm(e.target.value.trim());$$('#zs button').forEach(b=>b.hidden=b.dataset.z!=='outra'&&!norm(b.dataset.z).includes(w))});
 $('#zs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;D.z=b.dataset.z;D.m='e';save();$('#dZ').close();toast(D.z==='outra'?'Taxa a combinar com a loja':`Entrega em ${D.z}: ${brl(c(zona()[1]))}`)});
 
+/* compartilhar: janela do próprio celular quando existe, senão a nossa */
+const LINK=$('link[rel=canonical]').href,FRASE='Cardápio da Lucas Mix: pizzas, lanches e salgados, com pedido pelo WhatsApp.';
+$('#sL').value=LINK;$('#sW').href='https://wa.me/?text='+encodeURIComponent(FRASE+' '+LINK);
+$$('[data-comp]').forEach(b=>b.addEventListener('click',async()=>{if(navigator.share)try{await navigator.share({title:'Lucas Mix',text:FRASE,url:LINK});return}catch(e){if(e.name==='AbortError')return}mostra($('#dS'))}));
+$('#sC').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(LINK)}catch{$('#sL').select();if(!document.execCommand('copy')){toast('Segure o link para copiar');return}}toast('Link copiado')});
+
+/* tema */
+const tema=()=>{$$('#te button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tm===TEMA.modo));$('#tm').setAttribute('aria-label',TEMA.cor==='l'?'Usar tema escuro':'Usar tema claro')};
+addEventListener('tema',tema);tema();$('#tm').addEventListener('click',()=>TEMA.troca());$('#te').addEventListener('click',e=>{const b=e.target.closest('button');if(b)TEMA.poe(b.dataset.tm)});
+
 /* montar pizza */
 let B={s:'g',f:[]};const max=()=>TAM[ti(B.s)][3];
 const FL=[['Tradicionais',PZ],['Especiais',PE]];
@@ -397,7 +424,7 @@ function pizza(msg=''){
   $('#pS').innerHTML=TAM.map(t=>`<button type="button" data-s="${t[0]}" aria-pressed="${t[0]===B.s}">${t[1]}<span>${t[2]} pedaços</span></button>`).join('');
   const R=[36,42,48][k],pd=TAM[k][2],pt=(a,q)=>`${(q*Math.sin(a)).toFixed(2)} ${(-q*Math.cos(a)).toFixed(2)}`,cor=['var(--yel)','oklch(.62 .17 32)','var(--ink)'];
   $('#pD').innerHTML=`<circle r="${R+2}" fill="${n?'oklch(.6 .09 62)':'var(--up2)'}"/>`+Array.from({length:pd},(_,i)=>{const a=i*2*Math.PI/pd,b=(i+1)*2*Math.PI/pd,q=R-4;return`<path d="M0 0L${pt(a,q)}A${q} ${q} 0 0 1 ${pt(b,q)}Z" fill="${n?cor[Math.floor(i*n/pd)]:'var(--up)'}" stroke="var(--up)" stroke-width="2.2"/>`}).join('');
-  $('#pL').innerHTML=B.f.map((x,i)=>`<li style="color:${['var(--yel)','oklch(.74 .13 34)','var(--ink)'][i]}"><button type="button" data-rm="${x}" aria-label="Tirar ${P[x][1]}">${n>1?`1/${n} `:''}${P[x][1]}<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8"/></svg></button></li>`).join('');
+  $('#pL').innerHTML=B.f.map((x,i)=>`<li style="color:${['var(--t1)','var(--t2)','var(--ink)'][i]}"><button type="button" data-rm="${x}" aria-label="Tirar ${P[x][1]}">${n>1?`1/${n} `:''}${P[x][1]}<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8"/></svg></button></li>`).join('');
   $('#pH').textContent=msg||(!n?`Escolha até ${max()} sabores abaixo.`:n<max()?`Pronta! Se quiser, ${max()-n===1?'cabe mais 1 sabor':`cabem mais ${max()-n} sabores`}.`:'Pronta, com todos os sabores.');
   $$('#pF .op').forEach(o=>{const on=B.f.includes(o.dataset.f);o.setAttribute('aria-checked',on);o.setAttribute('aria-disabled',!on&&n>=max());o.querySelector('.tag').textContent=brl(c(P[o.dataset.f][3][k]))});
   $('#pA').textContent=n?`${B.i>=0?'Salvar':'Adicionar'} ${brl(unit({t:'p',s:B.s,f:B.f})*(B.i>=0?cart[B.i].q:1))}`:'Escolha um sabor';
@@ -462,7 +489,7 @@ $('#send').addEventListener('click',e=>{const bad=cart.length?check():'Nome';if(
 $('#fC').addEventListener('click',()=>{const t=$('#fT');t.select();navigator.clipboard?.writeText(t.value).then(()=>{$('#fC').textContent='Copiado';setTimeout(()=>$('#fC').textContent='Copiar',1800)}).catch(()=>{$('#fC').textContent='Texto selecionado'})});
 $('#fN').addEventListener('click',()=>{cart=[];paint();$('#dF').close()});
 $('#priv').addEventListener('click',()=>mostra($('#dV')));
-$('#vD').addEventListener('click',()=>{db.del('cart');db.del('dados');db.del('ult');GEO=null;geoUI();cart=[];for(const k in D)delete D[k];Object.assign(D,{m:'e',p:'Pix',z:''});for(const k in F)$('#k'+k).value='';paint();$('#dV').close();toast('Dados apagados')});
+$('#vD').addEventListener('click',()=>{db.del('cart');db.del('dados');db.del('ult');TEMA.poe('');GEO=null;geoUI();cart=[];for(const k in D)delete D[k];Object.assign(D,{m:'e',p:'Pix',z:''});for(const k in F)$('#k'+k).value='';paint();$('#dV').close();toast('Dados apagados')});
 paint();
 }
 </script>
