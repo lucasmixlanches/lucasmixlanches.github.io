@@ -3,7 +3,7 @@
 Site estático do cardápio digital, com pedido enviado pelo WhatsApp.
 
 - `index.html`: página, preços e taxas. Os dados ficam no bloco `DADOS DA LOJA`.
-- Horário, tempo de entrega e pedido mínimo: constantes `HORARIO`, `TEMPO` e `MINIMO` no mesmo bloco. Com `null`, não aparecem.
+- Horário, tempo de entrega e pedido mínimo: constantes `HORARIO`, `TEMPO` e `MINIMO` no mesmo bloco. Com `null`, não aparecem. O horário também está escrito no rodapé, no quadro de retirada, no JSON-LD (`openingHoursSpecification`) e no `llms.txt`. O ponto no mapa é a constante `MAPA`.
 - `img/sec/`: imagens das seções. Para trocar, substitua o arquivo de mesmo nome.
 
 Os dados do pedido ficam só no aparelho de quem compra. Não há senhas nem chaves neste repositório.
