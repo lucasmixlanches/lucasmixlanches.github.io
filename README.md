@@ -7,4 +7,4 @@ Site estático do cardápio digital, com pedido enviado pelo WhatsApp.
 - `img/sec/`: imagens das seções. Para trocar, substitua o arquivo de mesmo nome.
 
 Os dados do pedido ficam só no aparelho de quem compra. Não há senhas nem chaves neste repositório.
-- Tema claro e escuro: segue o sistema, com troca no topo e no rodapé. As cores ficam em `:root` (escuro) e `:root[data-t=l]` (claro).
+- Tema claro e escuro: segue o sistema, com troca no topo. As cores ficam em `:root` (escuro) e `:root[data-t=l]` (claro).
