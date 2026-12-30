@@ -8,4 +8,4 @@ Site estático do cardápio digital, com pedido enviado pelo WhatsApp.
 
 Os itens do pedido ficam só no aparelho de quem compra. Nome, telefone e endereço só são guardados ali se a pessoa marcar a opção. Não há senhas nem chaves neste repositório.
 - Tema claro e escuro: segue o sistema, com troca no topo. As cores ficam em `:root` (escuro) e `:root[data-t=l]` (claro).
-- Povoados distantes: const `LONGE` (taxa a partir da qual vale a regra, pedido mínimo, tempo e horário da pizza). Sabores de bebidas: `REFRI`, `SUCO` e `SUCOG`.
+- Povoados distantes: const `LONGE` (taxa a partir da qual vale a regra, pedido mínimo, tempo e horário da pizza). Sabores de bebidas: `REFRI` e `SUCOG`.
